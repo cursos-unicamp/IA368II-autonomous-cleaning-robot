@@ -39,9 +39,9 @@ Some figures also list **reference images** (in `images/<act>/references/`): dra
 
 **Data.** Wheel radius 0.0975 m, wheel separation 0.331 m · laser 240°, 0.05–5 m
 
-**Source.** sam_coppelia/scenes/scene_house_sam.ttt, rendered from the running simulation (`coppelia` branch, commit 56f81f7, 2026-12-03) with a temporary 1920 × 1080 vision sensor. The roof was hidden only for the render; nothing was saved to the scene.
+**Source.** sam_coppelia/scenes/scene_house_sam.ttt, rendered from the running simulation (`coppelia` branch, commit 56f81f7, 2026-12-03) with a temporary 1920 × 1080 vision sensor. SAM is standing next to the dining table, where Nav2 took it with a "go to the dining room" order (/pepper/go_to). The roof was hidden only for the render; nothing was saved to the scene.
 
-**Second shot.** [`01-sam-in-the-house-close.png`](../images/00-introduction/01-sam-in-the-house-close.png) — SAM in the bedroom, next to the person lying on the bed (same run).
+**Second shot.** [`01-sam-in-the-house-close.png`](../images/00-introduction/01-sam-in-the-house-close.png) — SAM standing next to the bed, with the person lying on it; Nav2 took it to the bedroom with a "go to the bedroom" order (same run).
 
 **Status.** ✅ Ready
 
