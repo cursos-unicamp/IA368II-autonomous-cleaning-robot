@@ -1,0 +1,23 @@
+# Piso sucio de la casa (frame map = world de CoppeliaSim). Mismo formato que pepper_cleaning/config/dirt.yaml:
+# cada zona es un rectángulo [xmin, xmax, ymin, ymax] cubierto de baldosas sucias de `tile` m; sólo se ponen
+# sobre celdas libres de maps/house (que ya tiene las paredes virtuales: contorno de las mesas y salidas con
+# desnivel) a `wall_margin` m de las paredes, lejos de las personas quietas de config/house.yaml
+# (`person_margin`) y de la base de carga (`dock_margin`).
+tile: 0.30
+wall_margin: 0.12      # centro de la baldosa a ≥ 0.27 m de la pared: SAM (centro a ~0.35) la alcanza con el cepillo
+person_margin: 0.55
+dock_margin: 0.9
+brush_radius: 0.25      # una baldosa se limpia si su centro pasa a menos de esto del centro de SAM
+zones:
+  sala:
+    name: a sala
+    rect: [0.2, 4.3, -3.3, -0.25]
+  comedor:
+    name: a sala de jantar
+    rect: [0.2, 4.3, 0.15, 2.8]
+  pasillo:
+    name: o corredor
+    rect: [4.4, 8.5, 0.1, 1.4]
+  dormitorio:
+    name: o quarto
+    rect: [7.1, 11.3, 2.2, 3.3]

@@ -1,0 +1,21 @@
+{
+ "lugar": "cama",
+ "lado": "L",
+ "fuente": "postura inicial pedida por Ervin (2026-11-26): robot derecho frente a la cama (sin inclinar), brazo izquierdo extendido al frente como en la mesa (espejado); el derecho en reposo",
+ "HipPitch": 0.0,
+ "KneePitch": 0.0,
+ "brazo": {
+  "LShoulderPitch": 0.05,
+  "LShoulderRoll": 0.5,
+  "LElbowYaw": -0.0,
+  "LElbowRoll": -0.85,
+  "LWristYaw": -0.0
+ },
+ "otro_brazo": {
+  "RShoulderPitch": 1.45,
+  "RShoulderRoll": -0.1,
+  "RElbowYaw": 0.0,
+  "RElbowRoll": 0.1,
+  "RWristYaw": 0.0
+ }
+}

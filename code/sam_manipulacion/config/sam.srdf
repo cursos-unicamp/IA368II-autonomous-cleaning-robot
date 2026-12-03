@@ -1,0 +1,433 @@
+<?xml version="1.0"?>
+<!-- GENERADO por sam_manipulacion/tools/make_srdf.py: no editar a mano. -->
+<robot name="sam">
+    <group name="right_arm">
+        <chain base_link="torso" tip_link="r_wrist" />
+    </group>
+    <group name="left_arm">
+        <chain base_link="torso" tip_link="l_wrist" />
+    </group>
+    <group name="both_arms">
+        <group name="left_arm" />
+        <group name="right_arm" />
+    </group>
+    <group name="head">
+        <chain base_link="torso" tip_link="Head" />
+    </group>
+    <group name="pelvis">
+        <joint name="HipRoll" />
+        <joint name="HipPitch" />
+        <joint name="KneePitch" />
+    </group>
+    <group name="left_hand">
+        <joint name="LIndexAbd" />
+        <joint name="LIndexProx" />
+        <joint name="LIndexDist" />
+        <joint name="LMiddleAbd" />
+        <joint name="LMiddleProx" />
+        <joint name="LMiddleDist" />
+        <joint name="LRingAbd" />
+        <joint name="LRingProx" />
+        <joint name="LRingDist" />
+        <joint name="LThumbAbd" />
+        <joint name="LThumbProx" />
+        <joint name="LThumbDist" />
+    </group>
+    <group name="right_hand">
+        <joint name="RIndexAbd" />
+        <joint name="RIndexProx" />
+        <joint name="RIndexDist" />
+        <joint name="RMiddleAbd" />
+        <joint name="RMiddleProx" />
+        <joint name="RMiddleDist" />
+        <joint name="RRingAbd" />
+        <joint name="RRingProx" />
+        <joint name="RRingDist" />
+        <joint name="RThumbAbd" />
+        <joint name="RThumbProx" />
+        <joint name="RThumbDist" />
+    </group>
+    <group_state name="arms_down" group="left_arm">
+        <joint name="LShoulderPitch" value="1.4500" />
+        <joint name="LShoulderRoll" value="0.2000" />
+        <joint name="LElbowYaw" value="0.0000" />
+        <joint name="LElbowRoll" value="-0.1000" />
+        <joint name="LWristYaw" value="0.0000" />
+    </group_state>
+    <group_state name="arms_down" group="right_arm">
+        <joint name="RShoulderPitch" value="1.4500" />
+        <joint name="RShoulderRoll" value="-0.1000" />
+        <joint name="RElbowYaw" value="0.0000" />
+        <joint name="RElbowRoll" value="0.1000" />
+        <joint name="RWristYaw" value="0.0000" />
+    </group_state>
+    <group_state name="arms_down" group="both_arms">
+        <joint name="LShoulderPitch" value="1.4500" />
+        <joint name="LShoulderRoll" value="0.2000" />
+        <joint name="LElbowYaw" value="0.0000" />
+        <joint name="LElbowRoll" value="-0.1000" />
+        <joint name="LWristYaw" value="0.0000" />
+        <joint name="RShoulderPitch" value="1.4500" />
+        <joint name="RShoulderRoll" value="-0.1000" />
+        <joint name="RElbowYaw" value="0.0000" />
+        <joint name="RElbowRoll" value="0.1000" />
+        <joint name="RWristYaw" value="0.0000" />
+    </group_state>
+    <group_state name="arms_forward" group="left_arm">
+        <joint name="LShoulderPitch" value="0.0" />
+        <joint name="LShoulderRoll" value="0.01872665" />
+        <joint name="LElbowYaw" value="0.0" />
+        <joint name="LElbowRoll" value="-0.01872665" />
+        <joint name="LWristYaw" value="0.0" />
+    </group_state>
+    <group_state name="arms_forward" group="right_arm">
+        <joint name="RShoulderPitch" value="0.0" />
+        <joint name="RShoulderRoll" value="-0.01872665" />
+        <joint name="RElbowYaw" value="0.0" />
+        <joint name="RElbowRoll" value="0.01872665" />
+        <joint name="RWristYaw" value="0.0" />
+    </group_state>
+    <group_state name="center" group="head">
+        <joint name="HeadYaw" value="0.0" />
+        <joint name="HeadPitch" value="0.0" />
+    </group_state>
+    <group_state name="straight" group="pelvis">
+        <joint name="HipRoll" value="0.0" />
+        <joint name="HipPitch" value="0.0" />
+        <joint name="KneePitch" value="0.0" />
+    </group_state>
+    <virtual_joint name="virtual_odom" type="floating" parent_frame="odom" child_link="base_footprint" />
+    <disable_collisions link1="Head" link2="Hip" reason="Never" />
+    <disable_collisions link1="Head" link2="LShoulder" reason="Never" />
+    <disable_collisions link1="Head" link2="Neck" reason="Adjacent" />
+    <disable_collisions link1="Head" link2="Pelvis" reason="Never" />
+    <disable_collisions link1="Head" link2="RShoulder" reason="Never" />
+    <disable_collisions link1="Head" link2="Tibia" reason="Never" />
+    <disable_collisions link1="Hip" link2="LBicep" reason="Never" />
+    <disable_collisions link1="Hip" link2="LElbow" reason="Never" />
+    <disable_collisions link1="Hip" link2="LForeArm" reason="Never" />
+    <disable_collisions link1="Hip" link2="LShoulder" reason="Never" />
+    <disable_collisions link1="Hip" link2="Neck" reason="Never" />
+    <disable_collisions link1="Hip" link2="Pelvis" reason="Adjacent" />
+    <disable_collisions link1="Hip" link2="RBicep" reason="Never" />
+    <disable_collisions link1="Hip" link2="RElbow" reason="Never" />
+    <disable_collisions link1="Hip" link2="RForeArm" reason="Never" />
+    <disable_collisions link1="Hip" link2="RShoulder" reason="Never" />
+    <disable_collisions link1="Hip" link2="Tibia" reason="Never" />
+    <disable_collisions link1="Hip" link2="torso" reason="Adjacent" />
+    <disable_collisions link1="LBicep" link2="LElbow" reason="Adjacent" />
+    <disable_collisions link1="LBicep" link2="LShoulder" reason="Adjacent" />
+    <disable_collisions link1="LBicep" link2="Neck" reason="Never" />
+    <disable_collisions link1="LBicep" link2="Pelvis" reason="Never" />
+    <disable_collisions link1="LBicep" link2="RBicep" reason="Never" />
+    <disable_collisions link1="LBicep" link2="RElbow" reason="Never" />
+    <disable_collisions link1="LBicep" link2="RForeArm" reason="Never" />
+    <disable_collisions link1="LBicep" link2="RShoulder" reason="Never" />
+    <disable_collisions link1="LBicep" link2="Tibia" reason="Never" />
+    <disable_collisions link1="LBicep" link2="l_wrist" reason="Never" />
+    <disable_collisions link1="LBicep" link2="r_wrist" reason="Never" />
+    <disable_collisions link1="LBicep" link2="torso" reason="Default" />
+    <disable_collisions link1="LElbow" link2="LForeArm" reason="Adjacent" />
+    <disable_collisions link1="LElbow" link2="LShoulder" reason="Never" />
+    <disable_collisions link1="LElbow" link2="Neck" reason="Never" />
+    <disable_collisions link1="LElbow" link2="Pelvis" reason="Never" />
+    <disable_collisions link1="LElbow" link2="RBicep" reason="Never" />
+    <disable_collisions link1="LElbow" link2="RElbow" reason="Never" />
+    <disable_collisions link1="LElbow" link2="RForeArm" reason="Never" />
+    <disable_collisions link1="LElbow" link2="RShoulder" reason="Never" />
+    <disable_collisions link1="LElbow" link2="Tibia" reason="Never" />
+    <disable_collisions link1="LElbow" link2="l_wrist" reason="Never" />
+    <disable_collisions link1="LElbow" link2="r_wrist" reason="Never" />
+    <disable_collisions link1="LElbow" link2="torso" reason="Never" />
+    <disable_collisions link1="LForeArm" link2="LShoulder" reason="Never" />
+    <disable_collisions link1="LForeArm" link2="Neck" reason="Never" />
+    <disable_collisions link1="LForeArm" link2="Pelvis" reason="Never" />
+    <disable_collisions link1="LForeArm" link2="RBicep" reason="Never" />
+    <disable_collisions link1="LForeArm" link2="RElbow" reason="Never" />
+    <disable_collisions link1="LForeArm" link2="RForeArm" reason="Never" />
+    <disable_collisions link1="LForeArm" link2="RShoulder" reason="Never" />
+    <disable_collisions link1="LForeArm" link2="Tibia" reason="Never" />
+    <disable_collisions link1="LForeArm" link2="l_wrist" reason="Adjacent" />
+    <disable_collisions link1="LForeArm" link2="r_wrist" reason="Never" />
+    <disable_collisions link1="LShoulder" link2="Neck" reason="Never" />
+    <disable_collisions link1="LShoulder" link2="Pelvis" reason="Never" />
+    <disable_collisions link1="LShoulder" link2="RBicep" reason="Never" />
+    <disable_collisions link1="LShoulder" link2="RElbow" reason="Never" />
+    <disable_collisions link1="LShoulder" link2="RForeArm" reason="Never" />
+    <disable_collisions link1="LShoulder" link2="RShoulder" reason="Never" />
+    <disable_collisions link1="LShoulder" link2="Tibia" reason="Never" />
+    <disable_collisions link1="LShoulder" link2="l_wrist" reason="Never" />
+    <disable_collisions link1="LShoulder" link2="r_wrist" reason="Never" />
+    <disable_collisions link1="LShoulder" link2="torso" reason="Adjacent" />
+    <disable_collisions link1="Neck" link2="Pelvis" reason="Never" />
+    <disable_collisions link1="Neck" link2="RBicep" reason="Never" />
+    <disable_collisions link1="Neck" link2="RElbow" reason="Never" />
+    <disable_collisions link1="Neck" link2="RForeArm" reason="Never" />
+    <disable_collisions link1="Neck" link2="RShoulder" reason="Never" />
+    <disable_collisions link1="Neck" link2="Tibia" reason="Never" />
+    <disable_collisions link1="Neck" link2="l_wrist" reason="Never" />
+    <disable_collisions link1="Neck" link2="r_wrist" reason="Never" />
+    <disable_collisions link1="Neck" link2="torso" reason="Adjacent" />
+    <disable_collisions link1="Pelvis" link2="RBicep" reason="Never" />
+    <disable_collisions link1="Pelvis" link2="RElbow" reason="Never" />
+    <disable_collisions link1="Pelvis" link2="RShoulder" reason="Never" />
+    <disable_collisions link1="Pelvis" link2="Tibia" reason="Adjacent" />
+    <disable_collisions link1="RBicep" link2="RElbow" reason="Adjacent" />
+    <disable_collisions link1="RBicep" link2="RShoulder" reason="Adjacent" />
+    <disable_collisions link1="RBicep" link2="Tibia" reason="Never" />
+    <disable_collisions link1="RBicep" link2="l_wrist" reason="Never" />
+    <disable_collisions link1="RBicep" link2="r_wrist" reason="Never" />
+    <disable_collisions link1="RBicep" link2="torso" reason="Default" />
+    <disable_collisions link1="RElbow" link2="RForeArm" reason="Adjacent" />
+    <disable_collisions link1="RElbow" link2="RShoulder" reason="Never" />
+    <disable_collisions link1="RElbow" link2="Tibia" reason="Never" />
+    <disable_collisions link1="RElbow" link2="l_wrist" reason="Never" />
+    <disable_collisions link1="RElbow" link2="r_wrist" reason="Never" />
+    <disable_collisions link1="RElbow" link2="torso" reason="Never" />
+    <disable_collisions link1="RForeArm" link2="RShoulder" reason="Never" />
+    <disable_collisions link1="RForeArm" link2="Tibia" reason="Never" />
+    <disable_collisions link1="RForeArm" link2="l_wrist" reason="Never" />
+    <disable_collisions link1="RForeArm" link2="r_wrist" reason="Adjacent" />
+    <disable_collisions link1="RShoulder" link2="Tibia" reason="Never" />
+    <disable_collisions link1="RShoulder" link2="l_wrist" reason="Never" />
+    <disable_collisions link1="RShoulder" link2="r_wrist" reason="Never" />
+    <disable_collisions link1="RShoulder" link2="torso" reason="Adjacent" />
+    <disable_collisions link1="Tibia" link2="l_wrist" reason="Never" />
+    <disable_collisions link1="Tibia" link2="r_wrist" reason="Never" />
+    <disable_collisions link1="Tibia" link2="torso" reason="Never" />
+    <group_state name="abierta" group="left_hand">
+        <joint name="LIndexAbd" value="0.0000" />
+        <joint name="LIndexProx" value="0.0000" />
+        <joint name="LIndexDist" value="0.0000" />
+        <joint name="LMiddleAbd" value="0.0000" />
+        <joint name="LMiddleProx" value="0.0000" />
+        <joint name="LMiddleDist" value="0.0000" />
+        <joint name="LRingAbd" value="0.0000" />
+        <joint name="LRingProx" value="0.0000" />
+        <joint name="LRingDist" value="0.0000" />
+        <joint name="LThumbAbd" value="0.0000" />
+        <joint name="LThumbProx" value="0.0000" />
+        <joint name="LThumbDist" value="0.0000" />
+    </group_state>
+    <group_state name="fuerza" group="left_hand">
+        <joint name="LIndexAbd" value="0.0000" />
+        <joint name="LIndexProx" value="1.2500" />
+        <joint name="LIndexDist" value="1.1250" />
+        <joint name="LMiddleAbd" value="0.0000" />
+        <joint name="LMiddleProx" value="1.2500" />
+        <joint name="LMiddleDist" value="1.1250" />
+        <joint name="LRingAbd" value="0.0000" />
+        <joint name="LRingProx" value="1.2500" />
+        <joint name="LRingDist" value="1.1250" />
+        <joint name="LThumbAbd" value="0.0000" />
+        <joint name="LThumbProx" value="1.2500" />
+        <joint name="LThumbDist" value="1.1250" />
+    </group_state>
+    <group_state name="pinza" group="left_hand">
+        <joint name="LIndexAbd" value="0.0000" />
+        <joint name="LIndexProx" value="1.0500" />
+        <joint name="LIndexDist" value="0.9450" />
+        <joint name="LMiddleAbd" value="0.0000" />
+        <joint name="LMiddleProx" value="1.5000" />
+        <joint name="LMiddleDist" value="1.3500" />
+        <joint name="LRingAbd" value="0.0000" />
+        <joint name="LRingProx" value="1.5000" />
+        <joint name="LRingDist" value="1.3500" />
+        <joint name="LThumbAbd" value="0.3000" />
+        <joint name="LThumbProx" value="0.7500" />
+        <joint name="LThumbDist" value="0.6750" />
+    </group_state>
+    <group_state name="preforma_pinza" group="left_hand">
+        <joint name="LIndexAbd" value="0.0000" />
+        <joint name="LIndexProx" value="0.3675" />
+        <joint name="LIndexDist" value="0.3307" />
+        <joint name="LMiddleAbd" value="0.0000" />
+        <joint name="LMiddleProx" value="0.5250" />
+        <joint name="LMiddleDist" value="0.4725" />
+        <joint name="LRingAbd" value="0.0000" />
+        <joint name="LRingProx" value="0.5250" />
+        <joint name="LRingDist" value="0.4725" />
+        <joint name="LThumbAbd" value="0.3000" />
+        <joint name="LThumbProx" value="0.2625" />
+        <joint name="LThumbDist" value="0.2362" />
+    </group_state>
+    <group_state name="preforma_fuerza" group="left_hand">
+        <joint name="LIndexAbd" value="0.0000" />
+        <joint name="LIndexProx" value="0.4375" />
+        <joint name="LIndexDist" value="0.3937" />
+        <joint name="LMiddleAbd" value="0.0000" />
+        <joint name="LMiddleProx" value="0.4375" />
+        <joint name="LMiddleDist" value="0.3937" />
+        <joint name="LRingAbd" value="0.0000" />
+        <joint name="LRingProx" value="0.4375" />
+        <joint name="LRingDist" value="0.3937" />
+        <joint name="LThumbAbd" value="0.0000" />
+        <joint name="LThumbProx" value="0.4375" />
+        <joint name="LThumbDist" value="0.3937" />
+    </group_state>
+    <group_state name="abierta" group="right_hand">
+        <joint name="RIndexAbd" value="0.0000" />
+        <joint name="RIndexProx" value="0.0000" />
+        <joint name="RIndexDist" value="0.0000" />
+        <joint name="RMiddleAbd" value="0.0000" />
+        <joint name="RMiddleProx" value="0.0000" />
+        <joint name="RMiddleDist" value="0.0000" />
+        <joint name="RRingAbd" value="0.0000" />
+        <joint name="RRingProx" value="0.0000" />
+        <joint name="RRingDist" value="0.0000" />
+        <joint name="RThumbAbd" value="0.0000" />
+        <joint name="RThumbProx" value="0.0000" />
+        <joint name="RThumbDist" value="0.0000" />
+    </group_state>
+    <group_state name="fuerza" group="right_hand">
+        <joint name="RIndexAbd" value="0.0000" />
+        <joint name="RIndexProx" value="1.2500" />
+        <joint name="RIndexDist" value="1.1250" />
+        <joint name="RMiddleAbd" value="0.0000" />
+        <joint name="RMiddleProx" value="1.2500" />
+        <joint name="RMiddleDist" value="1.1250" />
+        <joint name="RRingAbd" value="0.0000" />
+        <joint name="RRingProx" value="1.2500" />
+        <joint name="RRingDist" value="1.1250" />
+        <joint name="RThumbAbd" value="0.0000" />
+        <joint name="RThumbProx" value="1.2500" />
+        <joint name="RThumbDist" value="1.1250" />
+    </group_state>
+    <group_state name="pinza" group="right_hand">
+        <joint name="RIndexAbd" value="0.0000" />
+        <joint name="RIndexProx" value="1.0500" />
+        <joint name="RIndexDist" value="0.9450" />
+        <joint name="RMiddleAbd" value="0.0000" />
+        <joint name="RMiddleProx" value="1.5000" />
+        <joint name="RMiddleDist" value="1.3500" />
+        <joint name="RRingAbd" value="0.0000" />
+        <joint name="RRingProx" value="1.5000" />
+        <joint name="RRingDist" value="1.3500" />
+        <joint name="RThumbAbd" value="-0.3000" />
+        <joint name="RThumbProx" value="0.7500" />
+        <joint name="RThumbDist" value="0.6750" />
+    </group_state>
+    <group_state name="preforma_pinza" group="right_hand">
+        <joint name="RIndexAbd" value="0.0000" />
+        <joint name="RIndexProx" value="0.3675" />
+        <joint name="RIndexDist" value="0.3307" />
+        <joint name="RMiddleAbd" value="0.0000" />
+        <joint name="RMiddleProx" value="0.5250" />
+        <joint name="RMiddleDist" value="0.4725" />
+        <joint name="RRingAbd" value="0.0000" />
+        <joint name="RRingProx" value="0.5250" />
+        <joint name="RRingDist" value="0.4725" />
+        <joint name="RThumbAbd" value="-0.3000" />
+        <joint name="RThumbProx" value="0.2625" />
+        <joint name="RThumbDist" value="0.2362" />
+    </group_state>
+    <group_state name="preforma_fuerza" group="right_hand">
+        <joint name="RIndexAbd" value="0.0000" />
+        <joint name="RIndexProx" value="0.4375" />
+        <joint name="RIndexDist" value="0.3937" />
+        <joint name="RMiddleAbd" value="0.0000" />
+        <joint name="RMiddleProx" value="0.4375" />
+        <joint name="RMiddleDist" value="0.3937" />
+        <joint name="RRingAbd" value="0.0000" />
+        <joint name="RRingProx" value="0.4375" />
+        <joint name="RRingDist" value="0.3937" />
+        <joint name="RThumbAbd" value="0.0000" />
+        <joint name="RThumbProx" value="0.4375" />
+        <joint name="RThumbDist" value="0.3937" />
+    </group_state>
+    <disable_collisions link1="l_ah_index_distal" link2="l_ah_index_proximal" reason="Never" />
+    <disable_collisions link1="l_ah_index_distal" link2="l_ah_middle_distal" reason="Never" />
+    <disable_collisions link1="l_ah_index_distal" link2="l_ah_middle_proximal" reason="Never" />
+    <disable_collisions link1="l_ah_index_distal" link2="l_ah_palm" reason="Never" />
+    <disable_collisions link1="l_ah_index_distal" link2="l_ah_ring_distal" reason="Never" />
+    <disable_collisions link1="l_ah_index_distal" link2="l_ah_ring_proximal" reason="Never" />
+    <disable_collisions link1="l_ah_index_distal" link2="l_ah_thumb_distal" reason="Never" />
+    <disable_collisions link1="l_ah_index_distal" link2="l_ah_thumb_proximal" reason="Never" />
+    <disable_collisions link1="l_ah_index_distal" link2="LForeArm" reason="Adjacent" />
+    <disable_collisions link1="l_ah_index_proximal" link2="l_ah_middle_distal" reason="Never" />
+    <disable_collisions link1="l_ah_index_proximal" link2="l_ah_middle_proximal" reason="Never" />
+    <disable_collisions link1="l_ah_index_proximal" link2="l_ah_palm" reason="Never" />
+    <disable_collisions link1="l_ah_index_proximal" link2="l_ah_ring_distal" reason="Never" />
+    <disable_collisions link1="l_ah_index_proximal" link2="l_ah_ring_proximal" reason="Never" />
+    <disable_collisions link1="l_ah_index_proximal" link2="l_ah_thumb_distal" reason="Never" />
+    <disable_collisions link1="l_ah_index_proximal" link2="l_ah_thumb_proximal" reason="Never" />
+    <disable_collisions link1="l_ah_index_proximal" link2="LForeArm" reason="Adjacent" />
+    <disable_collisions link1="l_ah_middle_distal" link2="l_ah_middle_proximal" reason="Never" />
+    <disable_collisions link1="l_ah_middle_distal" link2="l_ah_palm" reason="Never" />
+    <disable_collisions link1="l_ah_middle_distal" link2="l_ah_ring_distal" reason="Never" />
+    <disable_collisions link1="l_ah_middle_distal" link2="l_ah_ring_proximal" reason="Never" />
+    <disable_collisions link1="l_ah_middle_distal" link2="l_ah_thumb_distal" reason="Never" />
+    <disable_collisions link1="l_ah_middle_distal" link2="l_ah_thumb_proximal" reason="Never" />
+    <disable_collisions link1="l_ah_middle_distal" link2="LForeArm" reason="Adjacent" />
+    <disable_collisions link1="l_ah_middle_proximal" link2="l_ah_palm" reason="Never" />
+    <disable_collisions link1="l_ah_middle_proximal" link2="l_ah_ring_distal" reason="Never" />
+    <disable_collisions link1="l_ah_middle_proximal" link2="l_ah_ring_proximal" reason="Never" />
+    <disable_collisions link1="l_ah_middle_proximal" link2="l_ah_thumb_distal" reason="Never" />
+    <disable_collisions link1="l_ah_middle_proximal" link2="l_ah_thumb_proximal" reason="Never" />
+    <disable_collisions link1="l_ah_middle_proximal" link2="LForeArm" reason="Adjacent" />
+    <disable_collisions link1="l_ah_palm" link2="l_ah_ring_distal" reason="Never" />
+    <disable_collisions link1="l_ah_palm" link2="l_ah_ring_proximal" reason="Never" />
+    <disable_collisions link1="l_ah_palm" link2="l_ah_thumb_distal" reason="Never" />
+    <disable_collisions link1="l_ah_palm" link2="l_ah_thumb_proximal" reason="Never" />
+    <disable_collisions link1="l_ah_palm" link2="LForeArm" reason="Adjacent" />
+    <disable_collisions link1="l_ah_ring_distal" link2="l_ah_ring_proximal" reason="Never" />
+    <disable_collisions link1="l_ah_ring_distal" link2="l_ah_thumb_distal" reason="Never" />
+    <disable_collisions link1="l_ah_ring_distal" link2="l_ah_thumb_proximal" reason="Never" />
+    <disable_collisions link1="l_ah_ring_distal" link2="LForeArm" reason="Adjacent" />
+    <disable_collisions link1="l_ah_ring_proximal" link2="l_ah_thumb_distal" reason="Never" />
+    <disable_collisions link1="l_ah_ring_proximal" link2="l_ah_thumb_proximal" reason="Never" />
+    <disable_collisions link1="l_ah_ring_proximal" link2="LForeArm" reason="Adjacent" />
+    <disable_collisions link1="l_ah_thumb_distal" link2="l_ah_thumb_proximal" reason="Never" />
+    <disable_collisions link1="l_ah_thumb_distal" link2="LForeArm" reason="Adjacent" />
+    <disable_collisions link1="l_ah_thumb_proximal" link2="LForeArm" reason="Adjacent" />
+    <disable_collisions link1="r_ah_index_distal" link2="r_ah_index_proximal" reason="Never" />
+    <disable_collisions link1="r_ah_index_distal" link2="r_ah_middle_distal" reason="Never" />
+    <disable_collisions link1="r_ah_index_distal" link2="r_ah_middle_proximal" reason="Never" />
+    <disable_collisions link1="r_ah_index_distal" link2="r_ah_palm" reason="Never" />
+    <disable_collisions link1="r_ah_index_distal" link2="r_ah_ring_distal" reason="Never" />
+    <disable_collisions link1="r_ah_index_distal" link2="r_ah_ring_proximal" reason="Never" />
+    <disable_collisions link1="r_ah_index_distal" link2="r_ah_thumb_distal" reason="Never" />
+    <disable_collisions link1="r_ah_index_distal" link2="r_ah_thumb_proximal" reason="Never" />
+    <disable_collisions link1="r_ah_index_distal" link2="RForeArm" reason="Adjacent" />
+    <disable_collisions link1="r_ah_index_proximal" link2="r_ah_middle_distal" reason="Never" />
+    <disable_collisions link1="r_ah_index_proximal" link2="r_ah_middle_proximal" reason="Never" />
+    <disable_collisions link1="r_ah_index_proximal" link2="r_ah_palm" reason="Never" />
+    <disable_collisions link1="r_ah_index_proximal" link2="r_ah_ring_distal" reason="Never" />
+    <disable_collisions link1="r_ah_index_proximal" link2="r_ah_ring_proximal" reason="Never" />
+    <disable_collisions link1="r_ah_index_proximal" link2="r_ah_thumb_distal" reason="Never" />
+    <disable_collisions link1="r_ah_index_proximal" link2="r_ah_thumb_proximal" reason="Never" />
+    <disable_collisions link1="r_ah_index_proximal" link2="RForeArm" reason="Adjacent" />
+    <disable_collisions link1="r_ah_middle_distal" link2="r_ah_middle_proximal" reason="Never" />
+    <disable_collisions link1="r_ah_middle_distal" link2="r_ah_palm" reason="Never" />
+    <disable_collisions link1="r_ah_middle_distal" link2="r_ah_ring_distal" reason="Never" />
+    <disable_collisions link1="r_ah_middle_distal" link2="r_ah_ring_proximal" reason="Never" />
+    <disable_collisions link1="r_ah_middle_distal" link2="r_ah_thumb_distal" reason="Never" />
+    <disable_collisions link1="r_ah_middle_distal" link2="r_ah_thumb_proximal" reason="Never" />
+    <disable_collisions link1="r_ah_middle_distal" link2="RForeArm" reason="Adjacent" />
+    <disable_collisions link1="r_ah_middle_proximal" link2="r_ah_palm" reason="Never" />
+    <disable_collisions link1="r_ah_middle_proximal" link2="r_ah_ring_distal" reason="Never" />
+    <disable_collisions link1="r_ah_middle_proximal" link2="r_ah_ring_proximal" reason="Never" />
+    <disable_collisions link1="r_ah_middle_proximal" link2="r_ah_thumb_distal" reason="Never" />
+    <disable_collisions link1="r_ah_middle_proximal" link2="r_ah_thumb_proximal" reason="Never" />
+    <disable_collisions link1="r_ah_middle_proximal" link2="RForeArm" reason="Adjacent" />
+    <disable_collisions link1="r_ah_palm" link2="r_ah_ring_distal" reason="Never" />
+    <disable_collisions link1="r_ah_palm" link2="r_ah_ring_proximal" reason="Never" />
+    <disable_collisions link1="r_ah_palm" link2="r_ah_thumb_distal" reason="Never" />
+    <disable_collisions link1="r_ah_palm" link2="r_ah_thumb_proximal" reason="Never" />
+    <disable_collisions link1="r_ah_palm" link2="RForeArm" reason="Adjacent" />
+    <disable_collisions link1="r_ah_ring_distal" link2="r_ah_ring_proximal" reason="Never" />
+    <disable_collisions link1="r_ah_ring_distal" link2="r_ah_thumb_distal" reason="Never" />
+    <disable_collisions link1="r_ah_ring_distal" link2="r_ah_thumb_proximal" reason="Never" />
+    <disable_collisions link1="r_ah_ring_distal" link2="RForeArm" reason="Adjacent" />
+    <disable_collisions link1="r_ah_ring_proximal" link2="r_ah_thumb_distal" reason="Never" />
+    <disable_collisions link1="r_ah_ring_proximal" link2="r_ah_thumb_proximal" reason="Never" />
+    <disable_collisions link1="r_ah_ring_proximal" link2="RForeArm" reason="Adjacent" />
+    <disable_collisions link1="r_ah_thumb_distal" link2="r_ah_thumb_proximal" reason="Never" />
+    <disable_collisions link1="r_ah_thumb_distal" link2="RForeArm" reason="Adjacent" />
+    <disable_collisions link1="r_ah_thumb_proximal" link2="RForeArm" reason="Adjacent" />
+    <disable_collisions link1="Tibia" link2="base_footprint" reason="Default" />
+    <disable_collisions link1="Head" link2="torso" reason="Always" />
+    <disable_collisions link1="LBicep" link2="LForeArm" reason="Never" />
+    <disable_collisions link1="RBicep" link2="RForeArm" reason="Never" />
+    <disable_collisions link1="Pelvis" link2="base_footprint" reason="Never" />
+</robot>

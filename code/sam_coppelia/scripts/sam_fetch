@@ -1,0 +1,5 @@
+#!/bin/bash
+# Lanza sam_coppelia.house_fetch (traer objetos con la manipulación de Ervin) con el entorno de sam_manipulacion:
+# ~/.venvs/sam_manip (cliente ZMQ de CoppeliaSim, scikit-learn, py_trees; ve los paquetes de ROS) o $SAM_MANIP_VENV.
+VENV=${SAM_MANIP_VENV:-$HOME/.venvs/sam_manip}
+exec "$VENV/bin/python" -m sam_coppelia.house_fetch "$@"

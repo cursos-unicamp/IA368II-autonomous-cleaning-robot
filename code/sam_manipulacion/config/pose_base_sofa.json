@@ -1,0 +1,22 @@
+{
+ "lugar": "sofa",
+ "lado": "R",
+ "fuente": "postura dejada por Ervin en la teleoperaci\u00f3n (2026-11-26): la m\u00e1s adecuada para la mano derecha",
+ "HipPitch": -0.55,
+ "KneePitch": 0.45,
+ "brazo": {
+  "RShoulderPitch": 1.2939,
+  "RShoulderRoll": -0.4422,
+  "RElbowYaw": 1.7579,
+  "RElbowRoll": 1.46,
+  "RWristYaw": -0.5543
+ },
+ "otro_brazo": {
+  "LShoulderPitch": 1.9946,
+  "LShoulderRoll": 0.2039,
+  "LElbowYaw": 0.0086,
+  "LElbowRoll": -0.1061,
+  "LWristYaw": 0.0054
+ },
+ "nota": "RElbowRoll 1,5609 \u2192 1,46: en 1,561 el codo estaba en su tope (1,562) y los movimientos que ped\u00edan doblarlo m\u00e1s no ten\u00edan IK"
+}

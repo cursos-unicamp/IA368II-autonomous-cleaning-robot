@@ -2,7 +2,7 @@
 
 A visual and technical record of the work completed by **Ervin Bolívar and Kevin** for the IA368II project at the University of Campinas (UNICAMP).
 
-This repository explains the project through concise, English-language notes, diagrams, and photographs. It is a curated project record—not the full working source repository.
+This repository explains the project through concise, English-language notes, diagrams, and photographs. It is a curated project record, and it also carries a runnable snapshot of the full system in `code/`.
 
 ## Project at a glance
 
@@ -29,10 +29,22 @@ The [image roteiro](docs/image-roteiro.md) explains the project figure by figure
 | 6 | Behavior trees, the phone app and the tree monitors (Groot2, Kervin panel) | 30–38 |
 | 7 | Integration (“bring me the banana”), open issues and levels of evidence | 39–44 |
 
+## Run it
+
+```bash
+./scripts/setup.sh    # once: dependencies, CoppeliaSim 4.10, ROS 2 workspace, Python environments
+./scripts/start.sh    # CoppeliaSim + ROS 2 stack + phone-app bridge + Kervin panel; Ctrl+C stops everything
+```
+
+Ubuntu 24.04 + ROS 2 Jazzy, NVIDIA GPU for visitors/voice. Details, phone app (APK in the
+[releases](https://github.com/cursos-unicamp/IA368II-autonomous-cleaning-robot/releases)), remote access and
+troubleshooting: [docs/running.md](docs/running.md).
+
 ## Documentation
 
 | Section | Description |
 |---|---|
+| [Running SAM](docs/running.md) | Clone-and-run guide: setup, start, phone app, remote access |
 | [Image roteiro](docs/image-roteiro.md) | Figure-by-figure explanation of the project, with key messages and data |
 | [Capture guide](docs/capture-guide.md) | Checklist and instructions for the pending screenshots and diagrams |
 | [Project overview](docs/project-overview.md) | Goals, scope, and system summary |
@@ -43,7 +55,12 @@ The [image roteiro](docs/image-roteiro.md) explains the project figure by figure
 
 ```text
 .
+├── code/                    # runnable snapshot: ROS 2 packages, house scene, phone app, Kervin panel
+├── scripts/
+│   ├── setup.sh             # one-time setup
+│   └── start.sh             # start the whole stack
 ├── docs/
+│   ├── running.md           # clone-and-run guide
 │   ├── image-roteiro.md     # The presentation script, figure by figure
 │   ├── capture-guide.md     # What is still to be captured or drawn
 │   ├── project-overview.md

@@ -1,0 +1,79 @@
+# Mismos controladores que Pepper en Gazebo (los sirve sam_bridge); manos con las 12 juntas de la escena.
+moveit_controller_manager: moveit_simple_controller_manager/MoveItSimpleControllerManager
+moveit_simple_controller_manager:
+  controller_names:
+  - pepper/LeftArm_controller
+  - pepper/RightArm_controller
+  - pepper/Head_controller
+  - pepper/Pelvis_controller
+  - pepper/LeftHand_controller
+  - pepper/RightHand_controller
+  pepper/LeftArm_controller:
+    type: FollowJointTrajectory
+    action_ns: follow_joint_trajectory
+    default: true
+    joints:
+    - LShoulderPitch
+    - LShoulderRoll
+    - LElbowYaw
+    - LElbowRoll
+    - LWristYaw
+  pepper/RightArm_controller:
+    type: FollowJointTrajectory
+    action_ns: follow_joint_trajectory
+    default: true
+    joints:
+    - RShoulderPitch
+    - RShoulderRoll
+    - RElbowYaw
+    - RElbowRoll
+    - RWristYaw
+  pepper/Head_controller:
+    type: FollowJointTrajectory
+    action_ns: follow_joint_trajectory
+    default: true
+    joints:
+    - HeadYaw
+    - HeadPitch
+  pepper/Pelvis_controller:
+    type: FollowJointTrajectory
+    action_ns: follow_joint_trajectory
+    default: true
+    joints:
+    - HipRoll
+    - HipPitch
+    - KneePitch
+  pepper/LeftHand_controller:
+    type: FollowJointTrajectory
+    action_ns: follow_joint_trajectory
+    default: true
+    joints:
+    - LIndexAbd
+    - LIndexProx
+    - LIndexDist
+    - LMiddleAbd
+    - LMiddleProx
+    - LMiddleDist
+    - LRingAbd
+    - LRingProx
+    - LRingDist
+    - LThumbAbd
+    - LThumbProx
+    - LThumbDist
+  pepper/RightHand_controller:
+    type: FollowJointTrajectory
+    action_ns: follow_joint_trajectory
+    default: true
+    joints:
+    - RIndexAbd
+    - RIndexProx
+    - RIndexDist
+    - RMiddleAbd
+    - RMiddleProx
+    - RMiddleDist
+    - RRingAbd
+    - RRingProx
+    - RRingDist
+    - RThumbAbd
+    - RThumbProx
+    - RThumbDist

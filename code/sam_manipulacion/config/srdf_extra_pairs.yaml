@@ -1,0 +1,7 @@
+# GENERADO por sam_manipulacion/tools/collision_pairs.py (lo lee make_srdf.py).
+- link1: Tibia
+  link2: base_footprint
+  reason: Default
+- link1: Head
+  link2: torso
+  reason: Always

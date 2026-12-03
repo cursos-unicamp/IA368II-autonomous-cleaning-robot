@@ -1,0 +1,72 @@
+{
+ "objeto": "banana",
+ "diametro": 0.0525,
+ "marco": "base_footprint (x, y del punto de agarre; rumbo del eje x del objeto)",
+ "fuente": "ensayos sostenidos de results/sam/pick/demos/auto_grasp_demo_gmm_d525.jsonl (2026-11-25)",
+ "poses": [
+  {
+   "ensayo": 1,
+   "x": 0.3127,
+   "y": -0.1333,
+   "rumbo": 0.0498,
+   "z_arriba": true,
+   "subida_mm": 68,
+   "verificacion": {
+    "sostenida": true,
+    "subida_mm": 51
+   }
+  },
+  {
+   "ensayo": 4,
+   "x": 0.274,
+   "y": -0.2045,
+   "rumbo": 0.4564,
+   "z_arriba": true,
+   "subida_mm": 47,
+   "verificacion": {
+    "sostenida": true,
+    "subida_mm": 65
+   }
+  },
+  {
+   "ensayo": 6,
+   "x": 0.319,
+   "y": -0.2002,
+   "rumbo": -0.1504,
+   "z_arriba": true,
+   "subida_mm": 66,
+   "verificacion": {
+    "sostenida": true,
+    "subida_mm": 71
+   }
+  }
+ ],
+ "descartadas": [
+  {
+   "ensayo": 2,
+   "x": 0.2723,
+   "y": -0.2199,
+   "rumbo": 0.2071,
+   "z_arriba": true,
+   "subida_mm": 64,
+   "verificacion": {
+    "sostenida": false,
+    "subida_mm": 34
+   }
+  },
+  {
+   "ensayo": 9,
+   "x": 0.2604,
+   "y": -0.2424,
+   "rumbo": 0.5778,
+   "z_arriba": true,
+   "subida_mm": 68,
+   "verificacion": {
+    "sostenida": false,
+    "subida_mm": -702
+   }
+  }
+ ],
+ "nota": "poses verificadas repitiendo el agarre autom\u00e1tico (banana 120 g, 2026-11-25): 3 de 5 sostuvieron. Descartadas: la del ensayo 2 (subi\u00f3 34 mm y resbal\u00f3) y la del 9 (x 0,26: casi en el borde de la mesa, cay\u00f3).",
+ "lado": "R"
+}

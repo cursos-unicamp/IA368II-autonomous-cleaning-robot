@@ -1,0 +1,5 @@
+#!/bin/bash
+# Lanza sam_coppelia.visitor_approach con el entorno de yolo_ros (ultralytics + CUDA), como el de
+# pepper_visitors: ~/pepper_ws/src/yolo_ros/yolo_ros/.venv (o $PEPPER_YOLO_VENV).
+VENV=${PEPPER_YOLO_VENV:-$HOME/pepper_ws/src/yolo_ros/yolo_ros/.venv}
+exec "$VENV/bin/python" -m sam_coppelia.visitor_approach "$@"

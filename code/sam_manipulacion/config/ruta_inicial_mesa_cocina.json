@@ -1,0 +1,20 @@
+{
+ "lugar": "mesa_cocina",
+ "fuente": "ense\u00f1ada con + en la teleoperaci\u00f3n (2026-11-26 19:13)",
+ "puntos": [
+  {
+   "RShoulderPitch": 1.5736235491066433,
+   "RShoulderRoll": -0.7415734606865092,
+   "RElbowYaw": 1.6332260602489654,
+   "RElbowRoll": 0.28123749744782944,
+   "RWristYaw": 1.7920910130802277
+  },
+  {
+   "RShoulderPitch": -0.38885273154315225,
+   "RShoulderRoll": -1.0387571301998468,
+   "RElbowYaw": 0.0004181871159167905,
+   "RElbowRoll": 0.008527860735804249,
+   "RWristYaw": -0.3529202613938276
+  }
+ ]
+}

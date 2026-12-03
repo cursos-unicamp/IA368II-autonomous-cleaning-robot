@@ -1,0 +1,46 @@
+# Cámaras de manipulación de SAM: las de la variante «sensores mejorados» de Gazebo
+# (tools/sensor_variant/urdf/pepper_sensores_mejorados.urdf.xacro, rama de manipulación), ahora en las dos manos.
+# Una sola fuente: make_urdf.py añade los marcos al URDF, add_cameras.py crea los sensores en la escena en esa
+# misma pose y sam_bridge los publica.
+#
+#   parent: eslabón del URDF · xyz/rpy: marco «cuerpo» de la cámara (x adelante, ROS), como el <origin> de Gazebo
+#   frame: nombre del marco (el óptico es <frame sin _frame>_optical_frame: z adelante, x derecha, y abajo)
+#   fov_deg: horizontal (el lado más largo, como el perspective angle de CoppeliaSim)
+#   rate_hz: en tiempo de SIMULACIÓN (la simulación va a 20 Hz; se renderiza cada round(20/rate) pasos)
+cameras:
+  depth_cerca:
+    parent: Head
+    frame: CameraDepthCerca_frame
+    xyz: [0.05138, 0.039, 0.1194]     # mismo punto que la cámara de profundidad original de Pepper
+    rpy: [0.0, 0.5, 0.0]              # inclinada 0,5 rad hacia abajo (head_cam_pitch)
+    width: 640
+    height: 480
+    fov_deg: 58.0
+    near: 0.10
+    far: 8.0
+    rate_hz: 10.0
+    topic: /pepper/camera/depth_cerca
+  wrist:                              # mano izquierda (mismo tópico que en Gazebo)
+    parent: l_wrist
+    frame: LWristCam_frame
+    xyz: [0.0, 0.0, -0.045]           # lado de la palma (−z de l_wrist); en Gazebo −0,035 (la Amazing Hand es más gruesa)
+    rpy: [0.0, 0.85, 0.0]             # mirando adelante, inclinada 0,85 rad hacia la palma (wrist_pitch)
+    width: 424
+    height: 240
+    fov_deg: 87.0
+    near: 0.05
+    far: 3.0
+    rate_hz: 10.0
+    topic: /pepper/camera/wrist
+  wrist_right:                        # mano derecha: misma pose (las dos manos son simétricas respecto de su muñeca)
+    parent: r_wrist
+    frame: RWristCam_frame
+    xyz: [0.0, 0.0, -0.045]
+    rpy: [0.0, 0.85, 0.0]
+    width: 424
+    height: 240
+    fov_deg: 87.0
+    near: 0.05
+    far: 3.0
+    rate_hz: 10.0
+    topic: /pepper/camera/wrist_right

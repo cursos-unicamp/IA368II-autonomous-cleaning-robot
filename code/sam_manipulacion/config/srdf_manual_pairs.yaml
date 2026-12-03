@@ -1,0 +1,17 @@
+# Pares desactivados A MANO (los lee make_srdf.py; collision_pairs.py no toca este archivo).
+# 2026-11-24, pick en la barra: el URDF usa en el brazo las mallas de colisión de Pepper, más
+# gruesas que las de SAM. Con ElbowYaw ≥ 0,8 y ElbowRoll ≤ −1,35 MoveIt da LBicep–LForeArm en contacto, pero las
+# formas respondables de la escena (/Sam/LBicep_respondable, /Sam/LForeArm_respondable) no chocan (sim.checkCollision
+# en 3 posturas). Son eslabones casi adyacentes (sólo los separa el codo) y el límite de ElbowRoll es el tope real.
+- link1: LBicep
+  link2: LForeArm
+  reason: Never
+- link1: RBicep
+  link2: RForeArm
+  reason: Never
+# Pelvis–base_footprint: con el torso inclinado (HipPitch −0,3) la malla de la pelvis toca la de la base. En la escena
+# no chocan: la máscara local de /Sam/Pelvis_respondable (0x01) no se cruza con la de /Sam (0xf0). El muestreo de
+# collision_pairs.py (todo en 0 por defecto) no lo detecta.
+- link1: Pelvis
+  link2: base_footprint
+  reason: Never

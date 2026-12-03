@@ -1,0 +1,12 @@
+# Base de carga de SAM en la casa (frame map = world de CoppeliaSim: map_offset 0).
+# Extremo este del dormitorio: la pared está en x = 12.40 (maps/house_floorplan); la base (0.22 m de fondo,
+# 0.50 de ancho, 0.30 de alto: el láser, a 0.22 m, la ve y Nav2 no la atraviesa) va pegada a ella, con la
+# cara de los contactos en x = 12.15 mirando al oeste. Delante hay ~5 m libres en y 2.2–3.2 (el haz IR,
+# 2.5 m, cabe entero) y ninguna persona a menos de 2.5 m (la quieta del dormitorio está en (9.4, 4.5)).
+# tools/build_scene.py crea la base en la escena con estos mismos valores.
+dock:
+  contact: [12.15, 2.75]      # punto de contacto (cara frontal de la base), donde debe llegar el frente de SAM
+  facing_deg: 180             # el haz IR sale hacia −x (hacia el interior del dormitorio)
+  predock: [10.5, 2.75, 0]    # pose de Nav2 delante de la base (x, y, yaw en grados): SAM mira a la base
+  size: [0.22, 0.50, 0.30]    # fondo, ancho, alto de la base en la escena [m]
+map_offset: [0.0, 0.0]        # map = world

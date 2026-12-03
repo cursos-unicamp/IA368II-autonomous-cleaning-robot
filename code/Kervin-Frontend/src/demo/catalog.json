@@ -1,0 +1,278 @@
+{
+ "intents": {
+  "clear_surface": {
+   "label": "LimparSuperficie",
+   "param": "lugar",
+   "doc": "Joga no lixo tudo o que há em cima"
+  },
+  "go_to_place": {
+   "label": "IrParaLugar",
+   "param": "lugar",
+   "doc": "Só se desloca até um lugar com nome"
+  },
+  "clean_area": {
+   "label": "LimparZona",
+   "param": "zona",
+   "doc": "Varredura em zigue-zague de uma zona ou da casa"
+  },
+  "charge": {
+   "label": "Carregar",
+   "param": "base",
+   "doc": "Vai para a base de carga e se acopla"
+  },
+  "bring_object": {
+   "label": "TrazerObjeto",
+   "param": "objeto",
+   "doc": "Busca um objeto e o entrega a quem pediu"
+  },
+  "teleop": {
+   "label": "Teleoperar",
+   "param": "modo",
+   "doc": "Movimento manual pelo app (direcional): não se planeja"
+  }
+ },
+ "templates": {
+  "clear_surface": {
+   "tipo": "secuencia",
+   "hijos": [
+    {
+     "tipo": "accion",
+     "primitiva": "IrPara",
+     "args": [
+      "{lugar}"
+     ]
+    },
+    {
+     "tipo": "accion",
+     "primitiva": "OlharSuperficie",
+     "args": [
+      "{lugar}"
+     ]
+    },
+    {
+     "tipo": "por_cada_objeto",
+     "hijos": [
+      {
+       "tipo": "accion",
+       "primitiva": "Aproximar",
+       "args": [
+        "{obj}"
+       ]
+      },
+      {
+       "tipo": "reintentar",
+       "intentos": 3,
+       "hijos": [
+        {
+         "tipo": "accion",
+         "primitiva": "Pegar",
+         "args": [
+          "{obj}"
+         ]
+        }
+       ]
+      },
+      {
+       "tipo": "accion",
+       "primitiva": "IrPara",
+       "args": [
+        "lixeira"
+       ]
+      },
+      {
+       "tipo": "accion",
+       "primitiva": "Soltar",
+       "args": [
+        "{obj}"
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "condicion",
+     "primitiva": "SuperficieVazia",
+     "args": [
+      "{lugar}"
+     ]
+    }
+   ]
+  },
+  "go_to_place": {
+   "tipo": "secuencia",
+   "hijos": [
+    {
+     "tipo": "accion",
+     "primitiva": "BuscarPose",
+     "args": [
+      "{lugar}"
+     ]
+    },
+    {
+     "tipo": "accion",
+     "primitiva": "IrPara",
+     "args": [
+      "{lugar}"
+     ]
+    },
+    {
+     "tipo": "condicion",
+     "primitiva": "Chegou",
+     "args": []
+    }
+   ]
+  },
+  "clean_area": {
+   "tipo": "secuencia",
+   "hijos": [
+    {
+     "tipo": "accion",
+     "primitiva": "DividirEmFaixas",
+     "args": [
+      "{zona}"
+     ]
+    },
+    {
+     "tipo": "fallback",
+     "hijos": [
+      {
+       "tipo": "condicion",
+       "primitiva": "BateriaSuficiente",
+       "args": []
+      },
+      {
+       "tipo": "accion",
+       "primitiva": "IrCarregar",
+       "args": []
+      }
+     ]
+    },
+    {
+     "tipo": "accion",
+     "primitiva": "PercorrerFaixas",
+     "args": []
+    }
+   ]
+  },
+  "charge": {
+   "tipo": "secuencia",
+   "hijos": [
+    {
+     "tipo": "accion",
+     "primitiva": "IrPara",
+     "args": [
+      "predock"
+     ]
+    },
+    {
+     "tipo": "accion",
+     "primitiva": "BuscarFeixeIR",
+     "args": []
+    },
+    {
+     "tipo": "accion",
+     "primitiva": "Acoplar",
+     "args": []
+    },
+    {
+     "tipo": "condicion",
+     "primitiva": "Carregando",
+     "args": []
+    }
+   ]
+  },
+  "bring_object": {
+   "tipo": "secuencia",
+   "hijos": [
+    {
+     "tipo": "accion",
+     "primitiva": "Buscar",
+     "args": [
+      "{objeto}"
+     ]
+    },
+    {
+     "tipo": "accion",
+     "primitiva": "IrPara",
+     "args": [
+      "{objeto}"
+     ]
+    },
+    {
+     "tipo": "reintentar",
+     "intentos": 3,
+     "hijos": [
+      {
+       "tipo": "accion",
+       "primitiva": "Pegar",
+       "args": [
+        "{objeto}"
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "accion",
+     "primitiva": "IrPara",
+     "args": [
+      "pessoa"
+     ]
+    },
+    {
+     "tipo": "accion",
+     "primitiva": "Entregar",
+     "args": [
+      "{objeto}"
+     ]
+    }
+   ]
+  },
+  "teleop": {
+   "tipo": "secuencia",
+   "hijos": [
+    {
+     "tipo": "accion",
+     "primitiva": "MoverBase",
+     "args": [
+      "{modo}"
+     ]
+    }
+   ]
+  }
+ },
+ "aliases": {
+  "mesa": "mesa_cocina",
+  "mesa del comedor": "mesa_cocina",
+  "mesa blanca": "mesa_cocina",
+  "comedor": "mesa_cocina",
+  "mesa de jantar": "mesa_cocina",
+  "sala de jantar": "mesa_cocina",
+  "sofá": "sofa",
+  "habitación": "dormitorio",
+  "habitacion": "dormitorio",
+  "cuarto": "dormitorio",
+  "quarto": "dormitorio",
+  "cozinha": "cocina",
+  "banheiro": "bano",
+  "baño": "bano",
+  "toda la casa": "casa",
+  "a casa toda": "casa",
+  "dock": "base",
+  "garrafa": "botella",
+  "maçã": "manzana",
+  "maca": "manzana",
+  "copo": "vaso"
+ },
+ "surfaceObjects": {
+  "mesa_cocina": [
+   "banana",
+   "botella"
+  ],
+  "sofa": [
+   "banana"
+  ],
+  "cama": [
+   "botella_cama_1",
+   "botella_cama_2"
+  ]
+ }
+}

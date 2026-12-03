@@ -1,0 +1,57 @@
+# Lugares con nombre de la casa (frame map = world de CoppeliaSim: maps/house.yaml se generó con
+# tools/map_to_world.py). Los usa place_navigator (pepper_visitors): "ve a la cocina" -> Nav2 a `pose`.
+#   pose: [x, y, yaw en grados] donde se para SAM, mirando a lo que da nombre al lugar
+#   name: cómo lo dice el robot (en portugués desde 2026-12-02); aliases: otras formas de nombrarlo (sin importar tildes ni mayúsculas)
+#   about: qué hay (lo lee Gemini para hablar del lugar)
+# Posiciones comprobadas sobre el plano exacto (maps/house_floorplan.png) con la huella de SAM.
+places:
+  inicio:
+    name: o ponto de partida
+    aliases: [inicio, partida, punto de partida, origen, ponto de partida, começo, comeco]
+    pose: [7.85, 0.7, 180]
+    about: Onde o SAM aparece ao iniciar a simulação, no fim do corredor junto à porta de entrada.
+  entrada:
+    name: a porta de entrada
+    aliases: [entrada, puerta, puerta de entrada, puerta principal, rampa, porta, porta de entrada, porta principal]
+    pose: [8.2, 0.65, 0]
+    about: Porta principal da casa, a leste do corredor; dá para a rampa de entrada.
+  pasillo:
+    name: o corredor
+    aliases: [pasillo, corredor, hall]
+    pose: [5.5, 0.75, 180]
+    about: Corredor que liga a entrada à sala de jantar, à sala e ao hall interno.
+  comedor:
+    name: a sala de jantar
+    aliases: [comedor, mesa del comedor, mesa, mesa de comer, sala de jantar, mesa de jantar]
+    pose: [3.1, 1.1, 180]
+    about: Mesa de jantar com quatro cadeiras a oeste do corredor.
+  cocina:
+    name: a cozinha
+    aliases: [cocina, mesón, meson, fregadero, lavaplatos, cozinha, pia, bancada]
+    pose: [3.3, 2.5, 90]
+    about: Cozinha com bancada, pia, cafeteira e micro-ondas na parede norte, e um balcão com banquetas.
+  barra:
+    name: o balcão da cozinha
+    aliases: [barra, taburetes, barra de la cocina, isla, balcao, balcao da cozinha, banquetas, ilha]
+    pose: [1.5, 2.4, 90]
+    about: Balcão comprido com banquetas no centro da cozinha.
+  sala:
+    name: a sala
+    aliases: [sala, sala de estar, living, tele, television, sofa, sillones, televisao, tv, poltronas]
+    pose: [2.9, -0.6, -120]
+    about: Sala de estar ao sul do corredor, com TV, uma mesa oval, duas poltronas e uma planta.
+  dormitorio:
+    name: o quarto
+    aliases: [dormitorio, cuarto, habitacion, cama, pieza, quarto]
+    pose: [9.6, 2.8, 45]
+    about: Quarto a leste, com cama de casal e um móvel de TV.
+  distribuidor:
+    name: o hall interno
+    aliases: [distribuidor, pasillo interior, recibidor, hall interno, corredor interno]
+    pose: [7.0, 2.2, 0]
+    about: Corredor interno entre o corredor principal e o quarto.
+  bano:
+    name: a porta do banheiro
+    aliases: [baño, bano, servicio, toilet, aseo, banheiro, lavabo]
+    pose: [5.3, 2.5, 90]
+    about: Pequeno hall em frente à porta do banheiro de visitas.

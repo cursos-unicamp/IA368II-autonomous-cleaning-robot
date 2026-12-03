@@ -1,0 +1,148 @@
+# Casa del profesor (scene_house.ttt) con SAM y personas. Frame "world" de CoppeliaSim, metros y grados.
+# Zonas (medidas en la vista cenital, 2026-11-24): pasillo x -0.1..8.8, y 0..1.4 · cocina-comedor x 0..4.3,
+# y 1.5..5.5 (isla en y 3.1..3.7) · sala x 0..4.3, y -3.5..0 · dormitorio x 8.9..12.4, y 1.5..5.5 ·
+# recibidor x 4.4..5.8, y 1.5..3.0.
+
+robot:
+  start: [7.9, 0.7, 180]       # extremo este del pasillo, mirando al oeste
+
+# Standing Bill: personas quietas (los "visitantes"). yaw = hacia dónde miran.
+# `label` + `call_from` [x, y, rumbo°]: personaje elegible en el selector de la app («Hablo como…», 2026-11-30). Al
+# llamar con un personaje SAM va a `call_from` (desde ahí se la ve), la busca con la cámara y se acerca a la persona
+# detectada a < 1 m de (x, y). Sin `label`, no aparece en el selector (la de la cama, la que camina).
+people_static:
+  # (2026-11-30) estaba de pie en (2.35, -1.55): al mover la mesa ovalada +0.75 m en x quedó encima del tablero. Ahora
+  # sentada en el sillón frente a la mesa (/house/livingroom/sofa[1], x 1.25–2.25, frente en y -2.66, mira al norte):
+  # torso en y ≈ -3.03, pies justo delante del sillón (pedido del usuario)
+  - {name: sala, x: 1.75, y: -2.62, yaw: 90, sitting: true, z: -0.06,
+     label: Pessoa sentada no sofá, call_from: [3.0, -2.3, 180]}
+  # Selector «Hablo como…» (2026-12-01, presentación): sólo 3 personajes con `label` — la del sofá, la de pie junto
+  # al baño y la echada en la cama. La de la cocina sigue en la escena, sin `label` (no sale en la app).
+  - {name: cocina, x: 3.20, y: 4.30, yaw: 90}         # frente al mesón del fregadero
+  - {name: recibidor, x: 4.80, y: 2.30, yaw: -90,     # de pie en el recibidor, junto a la puerta del baño (5.3, 2.5)
+     label: Pessoa em pé perto do banheiro, call_from: [5.0, 0.8, 90]}
+  # (2026-11-30) estaba de pie junto a la cama (9.40, 4.50); ahora echada en la cama (pedido del usuario): lado
+  # `Bed_sleep_right` (x 10.52), pies en y 3.52, cabeza al norte (almohadas), colchón a 0.50 m (cama elevada 11 cm)
+  # Echada: el láser (0.22 m) no la ve y YOLO no la toma bien tumbada → `no_detect`: SAM va a `call_from` (franja libre
+  # al oeste de la cama, x 9.2–10.0) y se pone de frente a `look_at` (su torso) sin buscarla.
+  - {name: dormitorio, x: 10.52, y: 3.52, z: 0.65, yaw: 90, lying: true,
+     label: Pessoa deitada na cama, call_from: [9.75, 4.20, 0], look_at: [10.52, 4.30], no_detect: true}
+
+# Bill on path: personas que caminan. Van del primer punto al último y vuelven, con pausas
+# en `pauses` (índices de la ruta) y en los extremos. speed en m/s.
+people_walking: []          # (2026-12-01) ninguna: la última se quitó a pedido del usuario
+  # (2026-11-28) antes seguía hasta (1.0, 0.40): pasaba justo por la pose de SAM frente a la mesa del comedor
+  # (manipulación, (1.33, 0.43)) y por la puerta de la sala; ahora sólo recorre el pasillo y vuelve en (4.4, 0.45).
+  # (2026-11-30) quitada a pedido del usuario la del pasillo (camisa roja): {name: pasillo, speed: 0.7, pauses: [1, 2],
+  # path: [[6.6, 0.45], [5.4, 0.45], [4.4, 0.45]]}. Además, parada al final de su ruta (4.4, 0.45) parecía quieta y SAM
+  # iba hacia ella en vez de a la persona de la cocina (corridas 7 y 10).
+  # (2026-12-01) quitada a pedido del usuario la última que caminaba (cocina-comedor): ya no queda ninguna.
+  # {name: cocina_comedor, speed: 0.6, pauses: [1, 2], path: [[3.5, 2.30], [2.4, 2.30], [1.2, 2.35], [0.4, 2.40]]}
+  # (2026-11-28) empezaba en (3.40, -0.60), en la misma puerta de la sala (abertura x 2.9–3.7 en y = 0), y se paraba
+  # ahí 3 s: SAM, apretado contra el marco con AMCL a 0.1 m, se trabó dos veces en (3.0, -0.3). Ahora empieza 0.5 m adentro.
+  # (2026-11-30) quitada a pedido del usuario la que caminaba por la sala (antes se paraba junto al basurero de la sala
+  # y luego junto a la persona quieta): {name: sala, speed: 0.5, pauses: [0, 1], path: [[3.85, -1.00], [3.85, -1.90]]}
+
+# Rutas (frame world) para route_driver: puntos que el robot visita en orden. Verificadas sobre el plano
+# exacto (maps/house_floorplan.png, tools/house_floorplan.py) con un radio de 0.28 m.
+routes:
+  # recorrido de mapeo (~55 m): pasillo, distribuidor, dormitorio, cuartito, cocina, sala y vuelta al inicio
+  # (cierra el lazo). La puerta del distribuidor en x = 6 está cerrada: se entra por la abertura x 6–7.
+  mapping: [[7.9, 0.7], [6.5, 0.8], [6.5, 2.2], [8.0, 2.3], [9.6, 2.6], [11.9, 2.6], [11.95, 3.9], [11.9, 2.6],
+            [9.6, 2.6], [9.6, 4.5], [9.6, 2.6], [6.5, 2.3], [6.5, 0.8], [5.3, 0.8], [5.3, 2.3], [5.3, 0.8],
+            [3.35, 0.8], [3.3, 2.4], [3.3, 4.35], [3.3, 2.4], [0.6, 2.4], [3.3, 2.4], [3.35, 0.8],
+            [3.35, -0.6], [3.2, -2.2], [2.45, -2.3], [2.45, -0.85], [3.35, -0.4], [3.35, 0.8], [7.9, 0.7]]
+  # Ojo: la mesa ovalada de la sala (x 0.3–1.85, y -1.2–-1.9) sólo tiene patas a la altura del láser,
+  # pero el tablero está a la altura del cuerpo de SAM: las rutas no pasan por debajo.
+
+# Paredes virtuales para Nav2 (segmentos [[x0, y0], [x1, y1]] que tools/map_to_world.py --block marca
+# como ocupados en maps/house.pgm). Son salidas al exterior con desnivel que el láser (horizontal, a
+# 0.22 m) no ve: en la primera prueba SAM salió de espaldas por la puerta de entrada y se cayó por la rampa.
+nav_blocked:
+  - [[8.85, -0.05], [8.85, 1.50]]    # puerta de entrada (este del pasillo) -> rampa
+  - [[7.65, -0.02], [8.90, -0.02]]   # abertura del pasillo al porche de entrada (sur)
+  - [[-0.05, 1.45], [-0.05, 2.60]]   # puerta del comedor al patio (oeste)
+  # mesas: el láser sólo ve las patas, pero SAM (1.2 m de alto) no cabe debajo del tablero
+  # mesa del comedor: borde del tablero medido en la malla (x 0.705–2.105, y 0.675–1.475; las patas de 5.5 cm
+  # llegan al borde). El contorno viejo (x 0.75–2.05, y 0.80–1.55) quedaba DENTRO de las patas: Nav2 metía a SAM
+  # contra la pata sureste (2.09, 0.69) camino del staging, las ruedas patinaban y AMCL se perdía (2026-11-29).
+  - [[0.70, 0.67], [2.11, 0.67]]
+  - [[2.11, 0.67], [2.11, 1.48]]
+  - [[2.11, 1.48], [0.70, 1.48]]
+  - [[0.70, 1.48], [0.70, 0.67]]
+  # mesa ovalada de la sala (contorno), corrida 0.75 m al este el 2026-11-28 (ver move_furniture)
+  - [[1.10, -1.20], [2.60, -1.20]]
+  - [[2.60, -1.20], [2.60, -1.90]]
+  - [[2.60, -1.90], [1.10, -1.90]]
+  - [[1.10, -1.90], [1.10, -1.20]]
+
+# Muebles quitados después del SLAM (rectángulos [x0, x1, y0, y1] que map_to_world.py --block deja libres):
+# la silla del medio del lado sur de la mesa del comedor (/house/diningchair[1], centro (1.33, 0.81)), que Ervin
+# quita para que la base de SAM llegue al borde de la mesa. Sólo la parte fuera del contorno virtual de la mesa.
+nav_clear:
+  - [1.08, 1.58, 0.52, 0.79]
+  # donde estaba la mesa ovalada de la sala antes de correrla (patas y contorno viejo, lado oeste)
+  - [0.28, 1.07, -1.98, -1.12]
+# Dónde quedó un mueble movido (rectángulos [x0, x1, y0, y1] que map_to_world.py --block marca ocupados): la mesa
+# de la sala en su sitio nuevo (sus travesaños, a la altura del láser, ya no coinciden con el mapa del SLAM).
+nav_fill:
+  - [1.13, 2.57, -1.87, -1.23]
+
+# Muebles movidos respecto de la casa del profesor (build_scene.py). La mesa ovalada de la sala (smalltable,
+# x 0.38–1.98) dejaba 0.72 m entre ella y el sofá oeste: SAM llegaba a la pose de agarre del sofá (Ervin:
+# (0.65, -2.37) mirando al sur) pero no podía girar para salir (huella de 0.53 × 0.56 m, radio de giro 0.37 m).
+# Corrida 0.75 m al este: queda un pasillo libre x 0.15–1.05 entre la pared oeste y la mesa, y SAM llega al sofá
+# de frente desde el norte, en línea recta (y sale marcha atrás).
+move_furniture:
+  - {path: /house/smalltable, dx: 0.75, dy: 0.0}
+
+# ---------------------------------------------------------------------------------------------------------------
+# Manipulación (Ervin, sam_manipulacion) en la escena integrada (2026-11-28). Los valores de los muebles, los
+# objetos y el basurero NO se repiten aquí: salen de sam_manipulacion/tools/build_house_manip.py (PLACES, OBJECTS,
+# BIN, place_frame); aquí sólo se dice qué se pone y dónde.
+physics:
+  bullet_iterations: 400     # Kevin usaba 100; con 100 la cadena del brazo cede 6–14 mm bajo la mano (README de Ervin)
+
+manipulation:
+  # muebles preparados como en docs/modificaciones_escenario.md: quitar (silla del comedor), cojín (sofá),
+  # elevar (cama, 4 cubos) y la caja «superficie» invisible (con colisión si el mueble no es respondable)
+  places: [mesa_cocina, sofa, cama]
+  arms: arms_down            # brazos en la postura de reposo de SAM (sam_manipulacion/config/arm_postures.yaml)
+  cameras: true              # sensores cam_depth_cerca (cabeza) y de las muñecas (config/cameras.yaml de Ervin)
+  # Cómo llegar a la pose de agarre de cada mueble (place_frame de Ervin). Las tres quedan donde Nav2 no sirve: la
+  # de la mesa en la franja de 0.7 m entre la pared sur y la mesa, la del sofá metida entre el asiento y el pasillo, la
+  # de la cama con el frente de la base bajo el colchón (el láser ve el borde: está en el mapa). Nav2 lleva a SAM a
+  # `staging` [x, y, yaw°], en espacio abierto, y el resto lo hace la aproximación fina con el ground truth, sin
+  # costmap (lo que hay a la altura de la base es sólo piso: el tablero y el asiento quedan por encima del láser):
+  # en línea recta hasta [x, y] de la pose de agarre y, al final, giro en el lugar a su yaw. La salida es el mismo
+  # camino al revés (marcha atrás hasta staging). Medido en results/coppelia/integracion_manip/summary.md.
+  approach:
+    # oeste por la franja (1.22 m) y giro de +90° bajo el tablero. `via` (ground truth, antes del tramo final y, al
+    # revés, a la salida): carril y = 0.35 para que el costado de SAM (media anchura 0.29) pase por debajo de la pata
+    # sureste (cara sur y = 0.69). Sin él la base rozaba la pata y luego el brazo derecho el tablero: las ruedas
+    # patinaban y AMCL se iba 0.7–1.0 m (contactos medidos con sim.getContactInfo, 2026-11-29).
+    mesa_cocina: {staging: [2.55, 0.43, 180], via: [[2.55, 0.35], [1.33, 0.35]]}
+    sofa: {staging: [0.65, -1.00, -90]}           # sur por el pasillo entre la pared oeste y la mesa (1.37 m)
+    cama: {staging: [9.40, 4.10, 0]}              # este (0.51 m); la cama no tiene demostraciones (sólo por si acaso)
+  # objetos para traer. alias: nombre en la escena (único); kind: tipo de OBJECTS; place: lugar de PLACES;
+  # bf: [adelante desde el borde, izquierda] en el marco base_footprint de place_frame (como `bf` de Ervin);
+  # yaw: rumbo respecto del robot en ese lugar (grados). La banana de la cocina está en una de las poses
+  # verificadas (config/poses_banana_exitosas.json, ensayo 1: x 0.313, y -0.133, rumbo 0.05 rad) para la mano
+  # derecha; la botella en la zona de la izquierda (x E+0.08–0.12, y 0.08–0.25), la banana del sofá en su zona.
+  objects:
+    - {alias: banana, kind: banana, place: mesa_cocina, bf: [0.063, -0.133], yaw: 3}
+    - {alias: botella_delgada, kind: botella_delgada, place: mesa_cocina, bf: [0.10, 0.15], yaw: 0}
+    - {alias: banana_sofa, kind: banana, place: sofa, bf: [0.08, -0.08], yaw: 6}
+
+# Basureros (modelo BIN de Ervin: caja abierta 0.24 × 0.24 × 0.55, estática, respondable): uno por habitación,
+# pegados a una esquina, fuera de las rutas, de las zonas de limpieza y del haz de la base de carga.
+#   xy: centro en el mundo. drop: pose de SAM [x, y, yaw°] para soltar con la mano `hand` tal como lo hace
+#   sam_skills.drop_in_bin (basurero en (0.42, ∓0.30) de base_footprint: frente de la base a ~2 cm del basurero).
+#   nav: pose 0.35 m más atrás (a la que va Nav2; el último tramo, recto, lo hace la aproximación fina). Con
+#   0.15 m Nav2 (tolerancia 0.25 m) se pasaba hasta 30 cm y SAM quedó trabado contra el basurero del dormitorio.
+bins:
+  - {name: basurero_cocina, room: cocina, xy: [4.10, 4.85], hand: R, drop: [3.80, 4.43, 90], nav: [3.80, 4.08, 90]}
+  # sala: subido 0.30 m al norte (2026-12-01; antes xy [4.22, -3.20], drop [3.80, -2.90], nav [3.45, -2.90]): Nav2
+  # se trababa en (3.70, -2.60), en el rincón entre el basurero, el florero y la pared, sin llegar a la meta.
+  - {name: basurero_sala, room: sala, xy: [4.22, -2.90], hand: R, drop: [3.80, -2.60, 0], nav: [3.50, -2.60, 0]}
+  - {name: basurero_dormitorio, room: dormitorio, xy: [12.22, 1.78], hand: R, drop: [11.80, 2.08, 0], nav: [11.45, 2.08, 0]}

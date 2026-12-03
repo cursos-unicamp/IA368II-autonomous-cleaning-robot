@@ -1,0 +1,10 @@
+# local secrets and runtime output
+.env
+logs/
+__pycache__/
+*.pyc
+# build outputs / environments of the apps
+code/Kervin-Backend/.venv/
+code/Kervin-Frontend/node_modules/
+code/pepper_app/build/
+code/pepper_app/.dart_tool/

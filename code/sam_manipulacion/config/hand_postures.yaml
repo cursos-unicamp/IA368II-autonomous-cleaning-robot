@@ -1,0 +1,191 @@
+# GENERADO por sam_manipulacion/tools/hand_postures.py: posturas de la Amazing Hand sin choques entre
+# dedos (sim.checkCollision sobre las mallas de la escena), válidas para las dos manos.
+# Por mano (L/R; la derecha con la abducción en espejo), juntas sin la letra: IndexProx → LIndexProx.
+# _medidas.tcp_mm: punto de agarre en el marco de la muñeca (l_wrist / r_wrist), mm.
+abierta:
+  L: {}
+  R: {}
+fuerza:
+  L:
+    IndexProx: 1.25
+    IndexDist: 1.125
+    IndexAbd: 0.0
+    MiddleProx: 1.25
+    MiddleDist: 1.125
+    MiddleAbd: 0.0
+    RingProx: 1.25
+    RingDist: 1.125
+    RingAbd: 0.0
+    ThumbProx: 1.25
+    ThumbDist: 1.125
+    ThumbAbd: 0.0
+  R:
+    IndexProx: 1.25
+    IndexDist: 1.125
+    IndexAbd: 0.0
+    MiddleProx: 1.25
+    MiddleDist: 1.125
+    MiddleAbd: 0.0
+    RingProx: 1.25
+    RingDist: 1.125
+    RingAbd: 0.0
+    ThumbProx: 1.25
+    ThumbDist: 1.125
+    ThumbAbd: 0.0
+pinza:
+  L:
+    MiddleProx: 1.5
+    MiddleDist: 1.35
+    MiddleAbd: 0.0
+    RingProx: 1.5
+    RingDist: 1.35
+    RingAbd: 0.0
+    IndexProx: 1.05
+    IndexDist: 0.945
+    IndexAbd: 0.0
+    ThumbProx: 0.75
+    ThumbDist: 0.675
+    ThumbAbd: 0.3
+  R:
+    MiddleProx: 1.5
+    MiddleDist: 1.35
+    MiddleAbd: 0.0
+    RingProx: 1.5
+    RingDist: 1.35
+    RingAbd: 0.0
+    IndexProx: 1.05
+    IndexDist: 0.945
+    IndexAbd: 0.0
+    ThumbProx: 0.75
+    ThumbDist: 0.675
+    ThumbAbd: -0.3
+preforma_pinza:
+  L:
+    MiddleProx: 0.525
+    MiddleDist: 0.4725
+    MiddleAbd: 0.0
+    RingProx: 0.525
+    RingDist: 0.4725
+    RingAbd: 0.0
+    IndexProx: 0.3675
+    IndexDist: 0.3307
+    IndexAbd: 0.0
+    ThumbProx: 0.2625
+    ThumbDist: 0.2362
+    ThumbAbd: 0.3
+  R:
+    MiddleProx: 0.525
+    MiddleDist: 0.4725
+    MiddleAbd: 0.0
+    RingProx: 0.525
+    RingDist: 0.4725
+    RingAbd: 0.0
+    IndexProx: 0.3675
+    IndexDist: 0.3307
+    IndexAbd: 0.0
+    ThumbProx: 0.2625
+    ThumbDist: 0.2362
+    ThumbAbd: -0.3
+preforma_fuerza:
+  L:
+    IndexProx: 0.4375
+    IndexDist: 0.3937
+    IndexAbd: 0.0
+    MiddleProx: 0.4375
+    MiddleDist: 0.3937
+    MiddleAbd: 0.0
+    RingProx: 0.4375
+    RingDist: 0.3937
+    RingAbd: 0.0
+    ThumbProx: 0.4375
+    ThumbDist: 0.3937
+    ThumbAbd: 0.0
+  R:
+    IndexProx: 0.4375
+    IndexDist: 0.3937
+    IndexAbd: 0.0
+    MiddleProx: 0.4375
+    MiddleDist: 0.3937
+    MiddleAbd: 0.0
+    RingProx: 0.4375
+    RingDist: 0.3937
+    RingAbd: 0.0
+    ThumbProx: 0.4375
+    ThumbDist: 0.3937
+    ThumbAbd: 0.0
+_medidas:
+  abierta:
+    L:
+      choques: []
+      tcp_mm:
+      - 147.2
+      - -0.1
+      - -22.2
+      apertura_mm: 215.1
+    R:
+      choques: []
+      tcp_mm:
+      - 147.2
+      - 0.1
+      - -22.3
+      apertura_mm: 215.1
+  fuerza:
+    L:
+      choques: []
+      tcp_mm:
+      - 82.7
+      - -0.0
+      - -47.0
+      apertura_mm: 55.0
+    R:
+      choques: []
+      tcp_mm:
+      - 82.7
+      - -0.0
+      - -47.1
+      apertura_mm: 55.0
+  pinza:
+    L:
+      choques: []
+      tcp_mm:
+      - 103.3
+      - -25.5
+      - -66.0
+      apertura_mm: 6.0
+    R:
+      choques: []
+      tcp_mm:
+      - 103.3
+      - 25.4
+      - -66.1
+      apertura_mm: 6.0
+  preforma_pinza:
+    L:
+      choques: []
+      tcp_mm:
+      - 120.3
+      - -26.6
+      - -73.7
+      apertura_mm: 140.0
+    R:
+      choques: []
+      tcp_mm:
+      - 120.2
+      - 26.5
+      - -73.8
+      apertura_mm: 140.0
+  preforma_fuerza:
+    L:
+      choques: []
+      tcp_mm:
+      - 143.4
+      - -0.1
+      - -55.4
+      apertura_mm: 118.8
+    R:
+      choques: []
+      tcp_mm:
+      - 143.3
+      - 0.0
+      - -55.4
+      apertura_mm: 118.8

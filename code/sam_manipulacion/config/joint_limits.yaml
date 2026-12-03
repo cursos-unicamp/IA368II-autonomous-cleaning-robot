@@ -1,0 +1,200 @@
+# Pepper (pepper_moveit_config/config/joint_limits.yaml) sin LHand/RHand + las 24 juntas de las
+# Amazing Hand (3 rad/s, 6 rad/s²). Generado por sam_manipulacion: ver README.
+default_velocity_scaling_factor: 0.5
+default_acceleration_scaling_factor: 0.5
+joint_limits:
+  HeadYaw:
+    has_velocity_limits: true
+    max_velocity: 7.33998
+    has_acceleration_limits: true
+    max_acceleration: 3.0
+  HeadPitch:
+    has_velocity_limits: true
+    max_velocity: 9.22756
+    has_acceleration_limits: true
+    max_acceleration: 3.0
+  HipRoll:
+    has_velocity_limits: true
+    max_velocity: 2.27032
+    has_acceleration_limits: true
+    max_acceleration: 3.0
+  HipPitch:
+    has_velocity_limits: true
+    max_velocity: 2.93276
+    has_acceleration_limits: true
+    max_acceleration: 3.0
+  KneePitch:
+    has_velocity_limits: true
+    max_velocity: 2.93276
+    has_acceleration_limits: true
+    max_acceleration: 3.0
+  LShoulderPitch:
+    has_velocity_limits: true
+    max_velocity: 7.33998
+    has_acceleration_limits: true
+    max_acceleration: 3.0
+  LShoulderRoll:
+    has_velocity_limits: true
+    max_velocity: 9.22756
+    has_acceleration_limits: true
+    max_acceleration: 3.0
+  LElbowYaw:
+    has_velocity_limits: true
+    max_velocity: 7.33998
+    has_acceleration_limits: true
+    max_acceleration: 3.0
+  LElbowRoll:
+    has_velocity_limits: true
+    max_velocity: 9.22756
+    has_acceleration_limits: true
+    max_acceleration: 3.0
+  LWristYaw:
+    has_velocity_limits: true
+    max_velocity: 17.3835
+    has_acceleration_limits: true
+    max_acceleration: 3.0
+  RShoulderPitch:
+    has_velocity_limits: true
+    max_velocity: 7.33998
+    has_acceleration_limits: true
+    max_acceleration: 3.0
+  RShoulderRoll:
+    has_velocity_limits: true
+    max_velocity: 9.22756
+    has_acceleration_limits: true
+    max_acceleration: 3.0
+  RElbowYaw:
+    has_velocity_limits: true
+    max_velocity: 7.33998
+    has_acceleration_limits: true
+    max_acceleration: 3.0
+  RElbowRoll:
+    has_velocity_limits: true
+    max_velocity: 9.22756
+    has_acceleration_limits: true
+    max_acceleration: 3.0
+  RWristYaw:
+    has_velocity_limits: true
+    max_velocity: 17.3835
+    has_acceleration_limits: true
+    max_acceleration: 3.0
+  LIndexAbd:
+    has_velocity_limits: true
+    max_velocity: 3.0
+    has_acceleration_limits: true
+    max_acceleration: 6.0
+  LIndexProx:
+    has_velocity_limits: true
+    max_velocity: 3.0
+    has_acceleration_limits: true
+    max_acceleration: 6.0
+  LIndexDist:
+    has_velocity_limits: true
+    max_velocity: 3.0
+    has_acceleration_limits: true
+    max_acceleration: 6.0
+  LMiddleAbd:
+    has_velocity_limits: true
+    max_velocity: 3.0
+    has_acceleration_limits: true
+    max_acceleration: 6.0
+  LMiddleProx:
+    has_velocity_limits: true
+    max_velocity: 3.0
+    has_acceleration_limits: true
+    max_acceleration: 6.0
+  LMiddleDist:
+    has_velocity_limits: true
+    max_velocity: 3.0
+    has_acceleration_limits: true
+    max_acceleration: 6.0
+  LRingAbd:
+    has_velocity_limits: true
+    max_velocity: 3.0
+    has_acceleration_limits: true
+    max_acceleration: 6.0
+  LRingProx:
+    has_velocity_limits: true
+    max_velocity: 3.0
+    has_acceleration_limits: true
+    max_acceleration: 6.0
+  LRingDist:
+    has_velocity_limits: true
+    max_velocity: 3.0
+    has_acceleration_limits: true
+    max_acceleration: 6.0
+  LThumbAbd:
+    has_velocity_limits: true
+    max_velocity: 3.0
+    has_acceleration_limits: true
+    max_acceleration: 6.0
+  LThumbProx:
+    has_velocity_limits: true
+    max_velocity: 3.0
+    has_acceleration_limits: true
+    max_acceleration: 6.0
+  LThumbDist:
+    has_velocity_limits: true
+    max_velocity: 3.0
+    has_acceleration_limits: true
+    max_acceleration: 6.0
+  RIndexAbd:
+    has_velocity_limits: true
+    max_velocity: 3.0
+    has_acceleration_limits: true
+    max_acceleration: 6.0
+  RIndexProx:
+    has_velocity_limits: true
+    max_velocity: 3.0
+    has_acceleration_limits: true
+    max_acceleration: 6.0
+  RIndexDist:
+    has_velocity_limits: true
+    max_velocity: 3.0
+    has_acceleration_limits: true
+    max_acceleration: 6.0
+  RMiddleAbd:
+    has_velocity_limits: true
+    max_velocity: 3.0
+    has_acceleration_limits: true
+    max_acceleration: 6.0
+  RMiddleProx:
+    has_velocity_limits: true
+    max_velocity: 3.0
+    has_acceleration_limits: true
+    max_acceleration: 6.0
+  RMiddleDist:
+    has_velocity_limits: true
+    max_velocity: 3.0
+    has_acceleration_limits: true
+    max_acceleration: 6.0
+  RRingAbd:
+    has_velocity_limits: true
+    max_velocity: 3.0
+    has_acceleration_limits: true
+    max_acceleration: 6.0
+  RRingProx:
+    has_velocity_limits: true
+    max_velocity: 3.0
+    has_acceleration_limits: true
+    max_acceleration: 6.0
+  RRingDist:
+    has_velocity_limits: true
+    max_velocity: 3.0
+    has_acceleration_limits: true
+    max_acceleration: 6.0
+  RThumbAbd:
+    has_velocity_limits: true
+    max_velocity: 3.0
+    has_acceleration_limits: true
+    max_acceleration: 6.0
+  RThumbProx:
+    has_velocity_limits: true
+    max_velocity: 3.0
+    has_acceleration_limits: true
+    max_acceleration: 6.0
+  RThumbDist:
+    has_velocity_limits: true
+    max_velocity: 3.0
+    has_acceleration_limits: true
+    max_acceleration: 6.0

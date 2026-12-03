@@ -1,0 +1,7 @@
+# Posturas de brazo propias de SAM que reemplazan a las de Pepper en el SRDF (make_srdf.py).
+# arms_down de Pepper deja el pulgar de la Amazing Hand dentro de la pelvis (l_ah_thumb_distal–Pelvis).
+# Estas son válidas con margen: siguen libres de colisión con cada junta movida ±0,05 rad (2026-11-24). La
+# muñeca en 0: con LWristYaw −1,0 el pulgar real toca la pelvis en CoppeliaSim (se queda en −0,70) aunque MoveIt la dé libre.
+arms_down:
+  left_arm:  {LShoulderPitch: 1.45, LShoulderRoll: 0.2, LElbowYaw: 0.0, LElbowRoll: -0.1, LWristYaw: 0.0}
+  right_arm: {RShoulderPitch: 1.45, RShoulderRoll: -0.1, RElbowYaw: 0.0, RElbowRoll: 0.1, RWristYaw: 0.0}

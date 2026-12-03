@@ -1,0 +1,72 @@
+{
+ "torso": {
+  "mesh": "torso.stl",
+  "coppelia": "/Sam/torso_respondable",
+  "triangles": 106
+ },
+ "Head": {
+  "mesh": "Head.stl",
+  "coppelia": "/Sam/Head_respondable",
+  "triangles": 1908
+ },
+ "Neck": {
+  "mesh": "Neck.stl",
+  "coppelia": "/Sam/Neck_respondable",
+  "triangles": 128
+ },
+ "Hip": {
+  "mesh": "Hip.stl",
+  "coppelia": "/Sam/Hips_respondable",
+  "triangles": 790
+ },
+ "Pelvis": {
+  "mesh": "Pelvis.stl",
+  "coppelia": "/Sam/Pelvis_respondable",
+  "triangles": 2698
+ },
+ "Tibia": {
+  "mesh": "Tibia.stl",
+  "coppelia": "/Sam/Tibia_respondable",
+  "triangles": 800
+ },
+ "LShoulder": {
+  "mesh": "LShoulder.stl",
+  "coppelia": "/Sam/LShoulder_respondable",
+  "triangles": 1320
+ },
+ "LBicep": {
+  "mesh": "LBicep.stl",
+  "coppelia": "/Sam/LBicep_respondable",
+  "triangles": 1726
+ },
+ "LElbow": {
+  "mesh": "LElbow.stl",
+  "coppelia": "/Sam/LElbow_respondable",
+  "triangles": 1610
+ },
+ "LForeArm": {
+  "mesh": "LForeArm.stl",
+  "coppelia": "/Sam/LForeArm_respondable",
+  "triangles": 1166
+ },
+ "RShoulder": {
+  "mesh": "RShoulder.stl",
+  "coppelia": "/Sam/RShoulder_respondable",
+  "triangles": 1324
+ },
+ "RBicep": {
+  "mesh": "RBicep.stl",
+  "coppelia": "/Sam/RBicep_respondable",
+  "triangles": 1734
+ },
+ "RElbow": {
+  "mesh": "RElbow.stl",
+  "coppelia": "/Sam/RElbow_respondable",
+  "triangles": 1614
+ },
+ "RForeArm": {
+  "mesh": "RForeArm.stl",
+  "coppelia": "/Sam/RForeArm_respondable",
+  "triangles": 1158
+ }
+}

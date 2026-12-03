@@ -1,0 +1,16 @@
+# slam_toolbox para SAM en la casa. Se carga DESPUÉS de pepper_gazebo_plugin/config/pepper_slam_toolbox.yaml
+# (vía pepper_multilaser_slam/launch/slam.launch.py): sólo lo que cambia.
+#
+# El láser de SAM es un fastHokuyo de 240° y 5 m con 683 rayos: denso, como el hokuyo de referencia de la
+# Fase 1, así que se dejan las penalizaciones de odometría de Karto por defecto (las de
+# slam_sparse_lasers.yaml eran para los 3 sectores de 15 rayos de Pepper). La odometría de las ruedas
+# patina al girar (~4 %): el scan matching lo corrige.
+slam_toolbox:
+  ros__parameters:
+    max_laser_range: 5.0
+    min_laser_range: 0.05
+    map_update_interval: 1.0
+    minimum_travel_distance: 0.2
+    minimum_travel_heading: 0.2
+    # la casa es pequeña: los lazos están a pocos metros
+    loop_search_maximum_distance: 4.0

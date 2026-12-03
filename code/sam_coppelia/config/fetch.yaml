@@ -1,0 +1,65 @@
+# Traer objetos con SAM en la casa (nodo sam_fetch, sam_coppelia/house_fetch.py).
+# Los lugares de recogida y los objetos son los del agarre aprendido de Ervin (sam_manipulacion: PLACES de
+# tools/build_house_manip.py y MODELS de tools/sam_skills.py); aquí sólo va lo que necesita la casa completa.
+
+places:
+  mesa_cocina:
+    name: a mesa da sala de jantar
+    room: comedor            # zona de config/dirt.yaml
+    bin: cocina              # basurero de ese ambiente (config/house.yaml: bins)
+    # cómo se llega: Nav2 al `staging` de config/house.yaml (manipulation.approach) y el último tramo recto con
+    # el ground truth (fine_approach.point_turn)
+    # nombre del objeto en la escena, si no es el mismo que en OBJECTS (dos bananas no pueden llamarse igual)
+    scene_alias: {}
+  sofa:
+    name: o sofá da sala
+    room: sala
+    bin: sala
+    scene_alias: {banana: banana_sofa}
+
+objects:
+  banana: {name: a banana, default_place: mesa_cocina}
+  botella_delgada: {name: a garrafa, default_place: mesa_cocina}
+
+# aproximación fina (sam_coppelia/fine_approach.py: recto desde el staging, giro final y correcciones). Ervin pedía
+# ~2 cm; en la casa el giro final de 90° en el sitio deja ~3 cm (deslizamiento de las ruedas) y una corrección corta
+# cuesta ~5 min de pared sin mejorar casi nada. Con 3.2 cm la banana se cogió al primer intento (el agarre usa la
+# pose PERCIBIDA del objeto, no la de la base): 3.5 cm de tolerancia (2026-11-28, prueba 1).
+approach:
+  tol_xy: 0.035
+  tol_yaw_deg: 3.0
+  v_max: 0.10
+  retries: 2
+  timeout: 600.0            # s de simulación
+  # centro de giro real respecto del eje medido, en el marco del robot (adelante, izquierda): el giro de 90° bajo la
+  # mesa dejó el eje 1.9/2.8 y 2.1/2.4 cm fuera (pruebas 1 y 2, 2026-11-28), igual las dos veces → se compensa
+  rot_center: [-0.003, 0.023]
+
+grasp_attempts: 3           # como el árbol clean_table de Ervin: reintentos con el objeto vuelto a percibir
+truth_fallback: false       # true: si el detector no ve el objeto, usar la pose real (queda en el registro)
+freeze_base: true           # base estática mientras manipula (como en los bancos de Ervin)
+nav_attempts: 4             # intentos de Nav2 hasta el staging (3 s entre uno y otro: una persona que camina lo aborta)
+skip_nav_within: 0.6        # a menos de esto del staging (al salir o si Nav2 se traba al llegar) sigue la aproximación fina
+relocalize_max_err: 0.30    # red de seguridad: recolocar AMCL con la pose real sólo si tras manipular quedó a más de esto.
+                            # Con el carril `via` de la mesa AMCL queda a 0.10–0.20 m (su sesgo normal en la casa); antes
+                            # (0.15) se disparaba siempre porque la base rozaba la pata y las ruedas patinaban (2026-11-29)
+
+carry:
+  # false: agarre físico también durante el transporte (puede caerse: se avisa con la fase `dropped`).
+  # true: respaldo, el objeto se pega a la palma SÓLO mientras SAM conduce (se despega antes de entregar o soltar).
+  # 2026-11-28 con agarre físico: 2 de 3 transportes bien (banana 6 m hasta el inicio; botella hasta el basurero) y
+  # 1 caída (banana sostenida por la punta, se cayó al retroceder desde la mesa) → respaldo activado.
+  attach: true
+  speed_percent: 50         # límite de velocidad de Nav2 mientras lleva el objeto
+
+handover:
+  distance: 0.80            # m a la persona
+  offer_at: [0.40, 0.14, 0.92]   # TCP al ofrecer, en base_footprint (y con el signo de la mano)
+  offer_wait: 30.0          # s de simulación esperando "gracias" antes de soltar igual
+  restock: true             # tras entregarlo (cae al piso: la persona simulada no puede tomarlo) vuelve a su sitio
+
+# basureros: se leen de config/house.yaml (`bins`, los pone build_scene.py). Formato aceptado por cuarto:
+#   bins: {cocina: {pos: [x, y], drop: [x, y, yaw_deg]}, ...}   (drop opcional: pose de SAM para soltar)
+#   bins: {cocina: [x, y], ...}
+bin_drop_dz_flat: -0.06      # objetos planos (banana): soltar 6 cm más bajo que la suelta de Ervin (0.72 → 0.66 m; borde a 0.55)
+bin_release: [0.42, 0.30]   # el basurero queda aquí respecto de base_footprint de Ervin al soltar (GIRO de Ervin)
