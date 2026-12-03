@@ -12,7 +12,7 @@ Each figure below has:
 
 Some figures also list **reference images** (in `images/<act>/references/`): drafts generated from the recorded data, alternative photos, and style references from the earlier Pepper phase. References marked “not for publication” are only there to show the expected layout.
 
-**Progress:** 39 ready · 24 partly ready (teleoperation capture pending) · 09, 10, 12 and 43 pending · 44 figures in total.
+**Progress:** 38 ready · 24 partly ready (teleoperation capture pending) · 09, 10, 12, 21 and 43 pending · 44 figures in total.
 
 > **Results are from simulation (CoppeliaSim)** and from a small number of runs unless stated otherwise. Several checks (object lifted, object in the bin, AMCL re-localisation) use the simulator's ground truth.
 
@@ -386,7 +386,7 @@ Some figures also list **reference images** (in `images/<act>/references/`): dra
 
 **Source.** results/sam/percepcion/cocina_ambos/2_histograma_z.png
 
-**Status.** ✅ Ready
+**Status.** 🛠 Diagram pending — see the [capture guide](capture-guide.md#21).
 
 ---
 

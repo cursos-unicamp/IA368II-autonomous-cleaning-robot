@@ -43,6 +43,7 @@ python3 sam_coppelia/tools/sam_bridge.py 8080 &        # app bridge
 | 14 | `images/03-navigation/14-costmaps.png` | 📸 Captured (2026-12-03) | ☑ |
 | 15 | `images/03-navigation/15-navfn-and-mppi.png` | 📸 Captured (2026-12-03) | ☑ |
 | 16 | `images/03-navigation/16-go-to-the-kitchen.png` | 📸 Captured (2026-12-03) | ☑ |
+| 21 | `images/04-perception/21-height-histogram.png` | 🛠 Diagram pending | ☐ |
 | 23 | `images/05-manipulation/23-kinematics-and-tcp.png` | 📸 Captured and labelled (2026-12-03) | ☑ |
 | 24 | `images/05-manipulation/24-demonstrations-to-gmm.gif` | 🟡 GIF of the GMM grasp (2026-12-03); teleoperation capture pending | ☐ |
 | 31 | `images/06-behavior-app-monitor/31-success-is-not-everything.png` | 🛠 Diagram (2026-12-03) | ☑ |
@@ -202,6 +203,15 @@ python3 sam_coppelia/tools/sam_bridge.py 8080 &        # app bridge
 - **Reference images (start from these):**
     - [`16-ref-house-map-places-draft.png`](../images/03-navigation/references/16-ref-house-map-places-draft.png) — Draft generated from sam_coppelia/maps/house.pgm and config/places.yaml: the saved map with the 10 named places and SAM's heading at each. Can be used as is or polished.
     - [`16-ref-museum-places-style.jpg`](../images/03-navigation/references/16-ref-museum-places-style.jpg) — Style reference only (Pepper museum version, not for publication): how the places map looked in the earlier phase.
+
+<a id="21"></a>
+
+### 21 · Finding the table with a height histogram — 🛠 Diagram pending
+
+- **File:** `images/04-perception/21-height-histogram.png`
+- **What it must show:** Histogram of the heights (z) of the depth-camera points, with the peak marked as the support surface. The previous image was withdrawn; a clearer one is being chosen.
+- **Message it supports:** The height with the most points is the support surface. The code comment mentions RANSAC, but what runs is this histogram.
+- **Where to get it:** results/sam/percepcion/cocina_ambos/
 
 <a id="23"></a>
 
