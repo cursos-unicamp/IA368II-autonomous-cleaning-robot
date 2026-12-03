@@ -53,7 +53,7 @@ python3 sam_coppelia/tools/sam_bridge.py 8080 &        # app bridge
 | 37 | `images/06-behavior-app-monitor/37-kervin-library-and-request.png` | 📸 Captured, in-browser demo (2026-12-03) | ☑ |
 | 38 | `images/06-behavior-app-monitor/38-kervin-summary.png` | 📸 Captured, in-browser demo (2026-12-03) | ☑ |
 | 39 | `images/07-integration-and-closing/39-bring-me-the-banana-chain.png` | 🛠 Diagram (2026-12-03) | ☑ |
-| 43 | `images/07-integration-and-closing/43-still-open.png` | 🛠 Diagram (2026-12-03) | ☑ |
+| 43 | `images/07-integration-and-closing/43-still-open.png` | 🛠 Diagram pending | ☐ |
 | 44 | `images/07-integration-and-closing/44-three-levels-of-evidence.png` | 🛠 Diagram (2026-12-03) | ☑ |
 
 <a id="01"></a>
@@ -311,7 +311,7 @@ python3 sam_coppelia/tools/sam_bridge.py 8080 &        # app bridge
 
 <a id="43"></a>
 
-### 43 · What is still open — ✅ Done
+### 43 · What is still open — 🛠 Diagram pending
 
 - **File:** `images/07-integration-and-closing/43-still-open.png`
 - **What it must show:** List of 5–6 items with a status icon.

@@ -760,7 +760,7 @@ Some figures also list **reference images** (in `images/<act>/references/`): dra
 
 **Source.** results/coppelia/fetch/*/summary.md; Kervin-Backend/README.md
 
-**Status.** ✅ Ready — diagram built from the sources listed above (2026-12-03).
+**Status.** 🛠 Diagram pending — see the [capture guide](capture-guide.md#43).
 
 **Reference images.**
 
