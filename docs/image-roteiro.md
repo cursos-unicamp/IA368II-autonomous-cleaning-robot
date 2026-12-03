@@ -227,7 +227,7 @@ Some figures also list **reference images** (in `images/<act>/references/`): dra
 
 **Source.** results/coppelia/slam/vacia_r1/overlay.png
 
-**Status.** ✅ Ready
+**Status.** 📸 Capture pending — see the [capture guide](capture-guide.md#12).
 
 ---
 
@@ -416,9 +416,9 @@ Some figures also list **reference images** (in `images/<act>/references/`): dra
 
 **Explanation.** Joints: ShoulderPitch, ShoulderRoll, ElbowYaw, ElbowRoll, WristYaw. KDL in MoveIt solves position only (position_only_ik), so there is a custom IK (ArmIK.solve, least squares with scipy) that also handles orientation. IK gives the final posture; getting there without collisions is a separate problem.
 
-**Source.** sam_manipulacion/sam_manipulacion/agarre.py
+**Source.** sam_manipulacion/sam_manipulacion/agarre.py · Render of the running simulation (`coppelia` 56f81f7, 2026-12-03): the right arm was sent to the joint angles of a recorded grasp demonstration (banana, kitchen table; results/sam/pick/demos/demos.jsonl) through /pepper/RightArm_controller, then rendered with a temporary vision sensor. Joint and TCP markers are projected from the scene positions; the TCP is drawn between the middle and thumb fingertips.
 
-**Status.** 🛠 Diagram pending — see the [capture guide](capture-guide.md#23).
+**Status.** ✅ Ready
 
 **Reference images.**
 

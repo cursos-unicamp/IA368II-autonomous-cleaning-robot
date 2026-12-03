@@ -38,11 +38,12 @@ python3 sam_coppelia/tools/sam_bridge.py 8080 &        # app bridge
 | 09 | `images/02-simulation/09-velocity-command.png` | 🛠 Diagram pending | ☐ |
 | 10 | `images/02-simulation/10-odometry-vs-ground-truth.png` | 🛠 Diagram pending | ☐ |
 | 11 | `images/02-simulation/11-tf-frames.png` | 📸 Capture pending | ☐ |
+| 12 | `images/03-navigation/12-slam-map-vs-house.png` | 📸 Capture pending | ☐ |
 | 13 | `images/03-navigation/13-amcl-particles.png` | 📸 Capture pending | ☐ |
 | 14 | `images/03-navigation/14-costmaps.png` | 📸 Capture pending | ☐ |
 | 15 | `images/03-navigation/15-navfn-and-mppi.png` | 📸 Capture pending | ☐ |
 | 16 | `images/03-navigation/16-go-to-the-kitchen.png` | 📸 Capture pending | ☐ |
-| 23 | `images/05-manipulation/23-kinematics-and-tcp.png` | 🛠 Diagram pending | ☐ |
+| 23 | `images/05-manipulation/23-kinematics-and-tcp.png` | 📸 Captured and labelled (2026-12-03) | ☑ |
 | 24 | `images/05-manipulation/24-demonstrations-to-gmm.png` | 📸 Capture pending | ☐ |
 | 31 | `images/06-behavior-app-monitor/31-success-is-not-everything.png` | 🛠 Diagram pending | ☐ |
 | 32 | `images/06-behavior-app-monitor/32-app-camera-and-control.png` | 📸 Capture pending | ☐ |
@@ -146,6 +147,16 @@ python3 sam_coppelia/tools/sam_bridge.py 8080 &        # app bridge
 - **Where to get it:** RViz2 with the TF display
 - **Reference images (start from these):**
     - [`11-ref-pepper-rviz-sensors.png`](../images/02-simulation/references/11-ref-pepper-rviz-sensors.png) — Style reference: Pepper sensors and frames in RViz2. The SAM capture should look similar.
+
+<a id="12"></a>
+
+### 12 · Mapping the house with SLAM — 📸 Capture pending
+
+- **File:** `images/03-navigation/12-slam-map-vs-house.png`
+- **What it must show:** The SLAM Toolbox map of the house next to (or over) the real walls of the scene, with the trajectory of the mapping run. The previous overlay was withdrawn; a clearer image is being chosen.
+- **Message it supports:** SLAM Toolbox built the map while estimating the trajectory: 0.053 m position error, versus 1.673 m with odometry alone.
+- **Numbers to include:** ATE RMSE 0.053 m with SLAM vs 1.673 m odometry · re-check on 2026-11-25: 0.050 m
+- **Where to get it:** results/coppelia/slam/vacia_r1/; sam_coppelia/maps/house.pgm
 
 <a id="13"></a>
 
