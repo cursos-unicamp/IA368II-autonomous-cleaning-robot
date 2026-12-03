@@ -35,8 +35,8 @@ python3 sam_coppelia/tools/sam_bridge.py 8080 &        # app bridge
 | 06 | `images/01-from-pepper-to-sam/06-pepper-vs-sam.png` | 🛠 Diagram (2026-12-03) | ☑ |
 | 07 | `images/01-from-pepper-to-sam/07-sam-urdf-pipeline.png` | 🛠 Diagram (2026-12-03) | ☑ |
 | 08 | `images/01-from-pepper-to-sam/08-same-interface-as-pepper.png` | 🛠 Diagram (2026-12-03) | ☑ |
-| 09 | `images/02-simulation/09-velocity-command.png` | 🛠 Diagram (2026-12-03) | ☑ |
-| 10 | `images/02-simulation/10-odometry-vs-ground-truth.png` | 🛠 Diagram (2026-12-03) | ☑ |
+| 09 | `images/02-simulation/09-velocity-command.png` | 🛠 Diagram pending | ☐ |
+| 10 | `images/02-simulation/10-odometry-vs-ground-truth.png` | 🛠 Diagram pending | ☐ |
 | 11 | `images/02-simulation/11-tf-frames.png` | 📸 Captured (2026-12-03) | ☑ |
 | 12 | `images/03-navigation/12-slam-map-vs-house.png` | 📸 Capture pending | ☐ |
 | 13 | `images/03-navigation/13-amcl-particles.png` | 📸 Captured (2026-12-03) | ☑ |
@@ -119,7 +119,7 @@ python3 sam_coppelia/tools/sam_bridge.py 8080 &        # app bridge
 
 <a id="09"></a>
 
-### 09 · A velocity command reaches the wheels — ✅ Done
+### 09 · A velocity command reaches the wheels — 🛠 Diagram pending
 
 - **File:** `images/02-simulation/09-velocity-command.png`
 - **What it must show:** Vertical flow: program → /sam/cmd_vel → sam_ros2.lua → motors → physics; and back: odom, groundtruth, scan, /clock.
@@ -129,7 +129,7 @@ python3 sam_coppelia/tools/sam_bridge.py 8080 &        # app bridge
 
 <a id="10"></a>
 
-### 10 · Odometry is not the true position — ✅ Done
+### 10 · Odometry is not the true position — 🛠 Diagram pending
 
 - **File:** `images/02-simulation/10-odometry-vs-ground-truth.png`
 - **What it must show:** Two overlaid arrows or bars (true vs odometry) for the turn.
