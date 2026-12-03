@@ -9,7 +9,7 @@ This repository explains the project through concise, English-language notes, di
 > **Status:** Documentation scaffold. Project details will be added as they are reviewed and confirmed.
 
 - **Course:** IA368II — Intelligent Autonomous Robots
-- **Team:** Ervin Bolívar and Kevin
+- **Team:** Ervin Bolívar and Kevin Inofuente
 - **Project:** Autonomous cleaning robot
 - **Core focus:** To be documented
 
