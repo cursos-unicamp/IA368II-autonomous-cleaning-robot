@@ -46,10 +46,10 @@ python3 sam_coppelia/tools/sam_bridge.py 8080 &        # app bridge
 | 23 | `images/05-manipulation/23-kinematics-and-tcp.png` | 📸 Captured and labelled (2026-12-03) | ☑ |
 | 24 | `images/05-manipulation/24-demonstrations-to-gmm.gif` | 🟡 GIF of the GMM grasp (2026-12-03); teleoperation capture pending | ☐ |
 | 31 | `images/06-behavior-app-monitor/31-success-is-not-everything.png` | 🛠 Diagram (2026-12-03) | ☑ |
-| 32 | `images/06-behavior-app-monitor/32-app-camera-and-control.png` | 📸 Capture pending | ☐ |
-| 33 | `images/06-behavior-app-monitor/33-app-chat-gemini.png` | 📸 Capture pending | ☐ |
-| 34 | `images/06-behavior-app-monitor/34-app-visitor.png` | 📸 Capture pending | ☐ |
-| 36 | `images/06-behavior-app-monitor/36-groot2-final-success.png` | 📸 Capture pending | ☐ |
+| 32 | `images/06-behavior-app-monitor/32-app-camera-and-control.png` | 📸 Captured (2026-12-03) | ☑ |
+| 33 | `images/06-behavior-app-monitor/33-app-chat-gemini.png` | 📸 Captured (2026-12-03) | ☑ |
+| 34 | `images/06-behavior-app-monitor/34-app-visitor.png` | 📸 Captured (2026-12-03) | ☑ |
+| 36 | `images/06-behavior-app-monitor/36-groot2-final-success.png` | 📸 Captured (2026-12-03) | ☑ |
 | 37 | `images/06-behavior-app-monitor/37-kervin-library-and-request.png` | 📸 Captured, in-browser demo (2026-12-03) | ☑ |
 | 38 | `images/06-behavior-app-monitor/38-kervin-summary.png` | 📸 Captured, in-browser demo (2026-12-03) | ☑ |
 | 39 | `images/07-integration-and-closing/39-bring-me-the-banana-chain.png` | 🛠 Diagram (2026-12-03) | ☑ |
@@ -238,7 +238,7 @@ python3 sam_coppelia/tools/sam_bridge.py 8080 &        # app bridge
 
 <a id="32"></a>
 
-### 32 · The app: camera and control — 📸 Capture pending
+### 32 · The app: camera and control — ✅ Done
 
 - **File:** `images/06-behavior-app-monitor/32-app-camera-and-control.png`
 - **What it must show:** App on the “Cámara & Control” tab with the YOLO view on a person in the house. On the emulator: `flutter run -d emulator-5554`.
@@ -250,7 +250,7 @@ python3 sam_coppelia/tools/sam_bridge.py 8080 &        # app bridge
 
 <a id="33"></a>
 
-### 33 · The app: talking to SAM — 📸 Capture pending
+### 33 · The app: talking to SAM — ✅ Done
 
 - **File:** `images/06-behavior-app-monitor/33-app-chat-gemini.png`
 - **What it must show:** 3–4 message conversation on the “Chat” tab: a place command and the arrival reply.
@@ -261,7 +261,7 @@ python3 sam_coppelia/tools/sam_bridge.py 8080 &        # app bridge
 
 <a id="34"></a>
 
-### 34 · The app: “Hablo como…” and asking for an object — 📸 Capture pending
+### 34 · The app: “Hablo como…” and asking for an object — ✅ Done
 
 - **File:** `images/06-behavior-app-monitor/34-app-visitor.png`
 - **What it must show:** Visitor tab with the “Hablo como…” selector open and, in a second shot, the conversation with the request.
@@ -271,7 +271,7 @@ python3 sam_coppelia/tools/sam_bridge.py 8080 &        # app bridge
 
 <a id="36"></a>
 
-### 36 · Live tree monitor (Groot2): SUCCESS — 📸 Capture pending
+### 36 · Live tree monitor (Groot2): SUCCESS — ✅ Done
 
 - **File:** `images/06-behavior-app-monitor/36-groot2-final-success.png`
 - **What it must show:** Groot2 screenshot at the end of a request (all nodes green except YaLoTengo).

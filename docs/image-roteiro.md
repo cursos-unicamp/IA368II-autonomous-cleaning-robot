@@ -12,7 +12,7 @@ Each figure below has:
 
 Some figures also list **reference images** (in `images/<act>/references/`): drafts generated from the recorded data, alternative photos, and style references from the earlier Pepper phase. References marked “not for publication” are only there to show the expected layout.
 
-**Progress:** 38 ready · 6 screenshots pending (12, 24, 32, 33, 34, 36) · 44 figures in total.
+**Progress:** 41 ready · 3 pending (12, 43) · 44 figures in total.
 
 > **Results are from simulation (CoppeliaSim)** and from a small number of runs unless stated otherwise. Several checks (object lifted, object in the bin, AMCL re-localisation) use the simulator's ground truth.
 
@@ -571,7 +571,7 @@ Some figures also list **reference images** (in `images/<act>/references/`): dra
 
 **Source.** pepper_app/lib/main.dart; sam_coppelia/tools/sam_bridge.py
 
-**Status.** 📸 Capture pending — see the [capture guide](capture-guide.md#32).
+**Status.** ✅ Ready — live capture: app on the Android emulator + `sam_bridge.py` + `house.launch.py` (2026-12-03). Plain camera view: SAM does not publish `/yolo/dbg_image`, so there is no YOLO view to show.
 
 **Reference images.**
 
@@ -590,7 +590,7 @@ Some figures also list **reference images** (in `images/<act>/references/`): dra
 
 **Source.** pepper_app/bridge/gemini_agent.py
 
-**Status.** 📸 Capture pending — see the [capture guide](capture-guide.md#33).
+**Status.** ✅ Ready — live capture (2026-12-03): “SAM, vá para a cozinha, por favor.” → Gemini → go_to_place → “Cheguei à cozinha.” (SAM now replies in Brazilian Portuguese).
 
 **Reference images.**
 
@@ -610,7 +610,7 @@ Some figures also list **reference images** (in `images/<act>/references/`): dra
 
 **Source.** pepper_app (Visitor tab); sam_coppelia/config/house.yaml (people_static)
 
-**Status.** 📸 Capture pending — see the [capture guide](capture-guide.md#34).
+**Status.** ✅ Ready — live capture (2026-12-03), four steps: selector open (now labelled “Falo como…”), request, offer, delivery. Requests sent as text to `/api/visitor_text` (same path as the microphone, without audio).
 
 ---
 
@@ -640,7 +640,7 @@ Some figures also list **reference images** (in `images/<act>/references/`): dra
 
 **Source.** Groot2 1.10 → Monitor → localhost:1670 → Connect → double-click “Pedido”
 
-**Status.** 📸 Capture pending — see the [capture guide](capture-guide.md#36).
+**Status.** ✅ Ready — live capture (2026-12-03) at the end of a real request from the app. Node names are now in Portuguese: “JaTenho · Já tenho a banana?” (FAILURE, correct) and “Desistir” (never ran).
 
 **Reference images.**
 
