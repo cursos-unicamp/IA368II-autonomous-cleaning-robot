@@ -6,7 +6,7 @@ This repository explains the project through concise, English-language notes, di
 
 ## Project at a glance
 
-> **Status:** Image roteiro drafted. 19 figures are in place; the remaining screenshots and diagrams are listed in the [capture guide](docs/capture-guide.md).
+> **Status:** Image roteiro drafted. 19 figures are in place and 22 reference images support the rest; the remaining screenshots and diagrams are listed in the [capture guide](docs/capture-guide.md).
 
 - **Course:** IA368II — Intelligent Autonomous Robots
 - **Team:** Ervin Bolívar and Kevin Inofuente
@@ -49,7 +49,7 @@ The [image roteiro](docs/image-roteiro.md) explains the project figure by figure
 │   ├── project-overview.md
 │   └── development-log.md
 ├── images/
-│   ├── 00-introduction/
+│   ├── 00-introduction/     # each act may have a references/ subfolder
 │   ├── 01-from-pepper-to-sam/
 │   ├── 02-simulation/
 │   ├── 03-navigation/
@@ -69,6 +69,8 @@ Keep image files in `images/` and reference them with relative paths, for exampl
 ```
 
 Figure files are numbered in presentation order. Pending figures are placeholders that say “PENDING SCREENSHOT” or “PENDING DIAGRAM”; replace them keeping the same file name.
+
+`references/` subfolders hold supporting material for the figures, named after the figure they support (`16-ref-…`): drafts generated from recorded data, alternative photos, and style references from the earlier Pepper phase. Style references are marked “not for publication” in the roteiro and are not meant to appear in the presentation.
 
 Add a short caption and relevant context for each figure. Do not include credentials, private data, or material that the team is not authorized to publish.
 

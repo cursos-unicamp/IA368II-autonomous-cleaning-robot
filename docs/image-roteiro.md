@@ -10,6 +10,8 @@ Each figure below has:
 - **Source** — where the image or the data comes from in the working repositories.
 - **Status** — ✅ ready · 📸 screenshot pending · 🛠 diagram pending. Pending figures have a placeholder image with the final file name; replace it without renaming. Instructions for each one are in the [capture guide](capture-guide.md).
 
+Some figures also list **reference images** (in `images/<act>/references/`): drafts generated from the recorded data, alternative photos, and style references from the earlier Pepper phase. References marked “not for publication” are only there to show the expected layout.
+
 **Progress:** 19 ready · 13 screenshots pending · 12 diagrams pending · 44 figures in total.
 
 > **Results are from simulation (CoppeliaSim)** and from a small number of runs unless stated otherwise. Several checks (object lifted, object in the bin, AMCL re-localisation) use the simulator's ground truth.
@@ -40,6 +42,10 @@ Each figure below has:
 **Source.** sam_coppelia/scenes/scene_house_sam.ttt
 
 **Status.** 📸 Capture pending — see the [capture guide](capture-guide.md#01).
+
+**Reference images.**
+
+  - [`01-ref-house-detail-bedroom.png`](../images/00-introduction/references/01-ref-house-detail-bedroom.png) — Detail of the house scene (bedroom, person lying on the bed). Shows the scene's look; the cover still needs SAM in a wide shot.
 
 ---
 
@@ -87,6 +93,10 @@ Each figure below has:
 
 **Status.** 🛠 Diagram pending — see the [capture guide](capture-guide.md#04).
 
+**Reference images.**
+
+  - [`04-ref-pepper-controllers-rqt.png`](../images/01-from-pepper-to-sam/references/04-ref-pepper-controllers-rqt.png) — Pepper V9 controllers in rqt: the V8 names (/pepper/*_controller) kept in ROS 2.
+
 ---
 
 ### 05 · The manipulation baseline: Pepper with MoveIt 2
@@ -114,6 +124,10 @@ Each figure below has:
 **Source.** Pepper: docs/img/fase1_rviz2.png · SAM: CoppeliaSim screenshot
 
 **Status.** 🛠 Diagram pending — see the [capture guide](capture-guide.md#06).
+
+**Reference images.**
+
+  - [`06-ref-sam-full-body.png`](../images/01-from-pepper-to-sam/references/06-ref-sam-full-body.png) — SAM full body (torso, Amazing Hands, differential base) in the bed test bench. Usable as the SAM half of the comparison.
 
 ---
 
@@ -191,6 +205,10 @@ Each figure below has:
 
 **Status.** 📸 Capture pending — see the [capture guide](capture-guide.md#11).
 
+**Reference images.**
+
+  - [`11-ref-pepper-rviz-sensors.png`](../images/02-simulation/references/11-ref-pepper-rviz-sensors.png) — Style reference: Pepper sensors and frames in RViz2. The SAM capture should look similar.
+
 ---
 
 ## Act 3 · Navigation
@@ -257,6 +275,10 @@ Each figure below has:
 
 **Status.** 📸 Capture pending — see the [capture guide](capture-guide.md#15).
 
+**Reference images.**
+
+  - [`15-ref-pepper-nav2-rviz.png`](../images/03-navigation/references/15-ref-pepper-nav2-rviz.png) — Style reference for figures 13–15: Pepper with Nav2 in RViz2 (AMCL particles, costmap inflation, path, Nav2 panel). Same panels to capture for SAM.
+
 ---
 
 ### 16 · “Go to the kitchen”
@@ -272,6 +294,11 @@ Each figure below has:
 **Source.** results/coppelia/nav/lugares_r2/summary.md; sam_coppelia/config/places.yaml
 
 **Status.** 📸 Capture pending — see the [capture guide](capture-guide.md#16).
+
+**Reference images.**
+
+  - [`16-ref-house-map-places-draft.png`](../images/03-navigation/references/16-ref-house-map-places-draft.png) — Draft generated from sam_coppelia/maps/house.pgm and config/places.yaml: the saved map with the 10 named places and SAM's heading at each. Can be used as is or polished.
+  - [`16-ref-museum-places-style.jpg`](../images/03-navigation/references/16-ref-museum-places-style.jpg) — Style reference only (Pepper museum version, not for publication): how the places map looked in the earlier phase.
 
 ---
 
@@ -289,6 +316,10 @@ Each figure below has:
 
 **Status.** ✅ Ready
 
+**Reference images.**
+
+  - [`17-ref-person-lying-bedroom.png`](../images/03-navigation/references/17-ref-person-lying-bedroom.png) — Alternative: the bedroom character for “Hablo como…” (person lying on the bed).
+
 ---
 
 ### 18 · Cleaning the house and recharging
@@ -304,6 +335,10 @@ Each figure below has:
 **Source.** results/coppelia/limpieza/r1/cleaning.png
 
 **Status.** ✅ Ready
+
+**Reference images.**
+
+  - [`18-ref-cleaning-with-visitors.png`](../images/03-navigation/references/18-ref-cleaning-with-visitors.png) — Alternative: cleaning run with visitor calls (5/5 pauses, 4/4 resumes).
 
 ---
 
@@ -382,6 +417,11 @@ Each figure below has:
 **Source.** sam_manipulacion/sam_manipulacion/agarre.py
 
 **Status.** 🛠 Diagram pending — see the [capture guide](capture-guide.md#23).
+
+**Reference images.**
+
+  - [`23-ref-arm-side-view.png`](../images/05-manipulation/references/23-ref-arm-side-view.png) — Side view of SAM's arm and hand reaching the banana: base image to label the joints and the TCP.
+  - [`23-ref-hand-holding-side.png`](../images/05-manipulation/references/23-ref-hand-holding-side.png) — Side view of the hand holding the banana: the TCP lies between the fingertips.
 
 ---
 
@@ -475,6 +515,12 @@ Each figure below has:
 
 **Status.** ✅ Ready
 
+**Reference images.**
+
+  - [`29-ref-before-stuck-on-thumb.png`](../images/05-manipulation/references/29-ref-before-stuck-on-thumb.png) — Before the fix: the banana got stuck on the thumb when released.
+  - [`29-ref-after-fix.png`](../images/05-manipulation/references/29-ref-after-fix.png) — After the fix: released with the hand open over the opening. Before/after pair for the slide.
+  - [`29-ref-bench-left-hand-bin.png`](../images/05-manipulation/references/29-ref-bench-left-hand-bin.png) — Test bench version: left hand dropping the bottle (mirrored posture).
+
 ---
 
 ## Act 6 · Behavior trees, app and tree monitor
@@ -507,6 +553,10 @@ Each figure below has:
 
 **Status.** 🛠 Diagram pending — see the [capture guide](capture-guide.md#31).
 
+**Reference images.**
+
+  - [`31-ref-log-excerpt-draft.png`](../images/06-behavior-app-monitor/references/31-ref-log-excerpt-draft.png) — Draft generated from results/sam/bt/mesa_cocina_v6_detector_1ep/salida.log, episode 1: the banana grasp fails twice and the banana is still seen on the table, yet the tree ends in Status.SUCCESS. Can be used as is or polished.
+
 ---
 
 ### 32 · The app: camera and control
@@ -521,6 +571,11 @@ Each figure below has:
 
 **Status.** 📸 Capture pending — see the [capture guide](capture-guide.md#32).
 
+**Reference images.**
+
+  - [`32-ref-app-camera-pepper.jpg`](../images/06-behavior-app-monitor/references/32-ref-app-camera-pepper.jpg) — Layout reference only (Pepper version of the app, not for publication): the Camera & Control tab.
+  - [`32-ref-app-yolo-pepper.jpg`](../images/06-behavior-app-monitor/references/32-ref-app-yolo-pepper.jpg) — Layout reference only (Pepper version): the YOLO view.
+
 ---
 
 ### 33 · The app: talking to SAM
@@ -534,6 +589,10 @@ Each figure below has:
 **Source.** pepper_app/bridge/gemini_agent.py
 
 **Status.** 📸 Capture pending — see the [capture guide](capture-guide.md#33).
+
+**Reference images.**
+
+  - [`33-ref-app-chat-pepper.jpg`](../images/06-behavior-app-monitor/references/33-ref-app-chat-pepper.jpg) — Layout reference only (Pepper version, museum places): the Chat tab. The SAM capture should show house places.
 
 ---
 
@@ -580,6 +639,10 @@ Each figure below has:
 **Source.** Groot2 1.10 → Monitor → localhost:1670 → Connect → double-click “Pedido”
 
 **Status.** 📸 Capture pending — see the [capture guide](capture-guide.md#36).
+
+**Reference images.**
+
+  - [`36-ref-groot2-test-tree.png`](../images/06-behavior-app-monitor/references/36-ref-groot2-test-tree.png) — Toy tree used to test the Groot2 protocol. Reference for the Groot2 look; not the real fetch tree.
 
 ---
 
@@ -643,6 +706,10 @@ Each figure below has:
 
 **Status.** ✅ Ready
 
+**Reference images.**
+
+  - [`40-ref-bottle-lifted-in-house.png`](../images/07-integration-and-closing/references/40-ref-bottle-lifted-in-house.png) — Alternative: the bottle lifted in the house, on the way to the kitchen bin.
+
 ---
 
 ### 41 · Delivery to the person
@@ -675,6 +742,10 @@ Each figure below has:
 
 **Status.** ✅ Ready
 
+**Reference images.**
+
+  - [`42-ref-grasp-on-sofa.png`](../images/07-integration-and-closing/references/42-ref-grasp-on-sofa.png) — The grasp on the sofa in the same run (hand wraps the banana as in the bench). Pairs with the bin photo.
+
 ---
 
 ### 43 · What is still open
@@ -688,6 +759,10 @@ Each figure below has:
 **Source.** results/coppelia/fetch/*/summary.md; Kervin-Backend/README.md
 
 **Status.** 🛠 Diagram pending — see the [capture guide](capture-guide.md#43).
+
+**Reference images.**
+
+  - [`43-ref-bed-raised-on-cubes.png`](../images/07-integration-and-closing/references/43-ref-bed-raised-on-cubes.png) — Lesson learned: the bed was raised 11 cm on cubes, yet the bottle on the bed was withdrawn (the fingers tip it over).
 
 ---
 

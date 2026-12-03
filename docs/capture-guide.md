@@ -2,6 +2,8 @@
 
 Checklist for completing the figures of the [image roteiro](image-roteiro.md). Each pending figure already has a placeholder in `images/`; **overwrite it with the same file name** so the roteiro picks it up without edits.
 
+Where a figure lists reference images, start from them: two are drafts generated from the recorded data (16 and 31) and can be used directly once reviewed; the Pepper-phase images are style references only.
+
 ## General rules
 
 - PNG, 16:9 when possible, at least 1280 × 720. Crop out desktop bars, terminals with personal paths and anything not relevant.
@@ -62,6 +64,8 @@ python3 sam_coppelia/tools/sam_bridge.py 8080 &        # app bridge
 - **Message it supports:** SAM is the lab robot: Pepper's upper body with two Amazing Hands on a two-wheel base, inside the professor's house scene.
 - **Numbers to include:** Wheel radius 0.0975 m, wheel separation 0.331 m · laser 240°, 0.05–5 m
 - **Where to get it:** sam_coppelia/scenes/scene_house_sam.ttt
+- **Reference images (start from these):**
+    - [`01-ref-house-detail-bedroom.png`](../images/00-introduction/references/01-ref-house-detail-bedroom.png) — Detail of the house scene (bedroom, person lying on the bed). Shows the scene's look; the cover still needs SAM in a wide shot.
 
 <a id="02"></a>
 
@@ -80,6 +84,8 @@ python3 sam_coppelia/tools/sam_bridge.py 8080 &        # app bridge
 - **What it must show:** 6–8 row table: V8 name | ROS 1 type | ROS 2 equivalent.
 - **Message it supports:** We kept the V8 naming: /pepper namespace, same topics, controllers and frames. Anyone who knows V8 recognises the V9 `ros2 topic list`.
 - **Where to get it:** Pepper-in-ROS2-Jazzy-and-Ubuntu-24 · README.md, section “Nomenclatura: V8 (ROS 1) → V9 (ROS 2)”
+- **Reference images (start from these):**
+    - [`04-ref-pepper-controllers-rqt.png`](../images/01-from-pepper-to-sam/references/04-ref-pepper-controllers-rqt.png) — Pepper V9 controllers in rqt: the V8 names (/pepper/*_controller) kept in ROS 2.
 
 <a id="06"></a>
 
@@ -89,6 +95,8 @@ python3 sam_coppelia/tools/sam_bridge.py 8080 &        # app bridge
 - **What it must show:** Two images with arrows labelled “kept” / “changed”. For SAM, a front view in CoppeliaSim on a neutral background.
 - **Message it supports:** SAM keeps Pepper's torso, head and arms, but changes the hands (Amazing Hand) and the base (differential instead of holonomic).
 - **Where to get it:** Pepper: docs/img/fase1_rviz2.png · SAM: CoppeliaSim screenshot
+- **Reference images (start from these):**
+    - [`06-ref-sam-full-body.png`](../images/01-from-pepper-to-sam/references/06-ref-sam-full-body.png) — SAM full body (torso, Amazing Hands, differential base) in the bed test bench. Usable as the SAM half of the comparison.
 
 <a id="07"></a>
 
@@ -136,6 +144,8 @@ python3 sam_coppelia/tools/sam_bridge.py 8080 &        # app bridge
 - **What it must show:** RViz2 with TF enabled and frame names visible, large axes. Optional: `ros2 run tf2_tools view_frames` and crop the tree.
 - **Message it supports:** Every measurement says which frame it was taken in. TF chains map → odom → base_footprint → laser.
 - **Where to get it:** RViz2 with the TF display
+- **Reference images (start from these):**
+    - [`11-ref-pepper-rviz-sensors.png`](../images/02-simulation/references/11-ref-pepper-rviz-sensors.png) — Style reference: Pepper sensors and frames in RViz2. The SAM capture should look similar.
 
 <a id="13"></a>
 
@@ -166,6 +176,8 @@ python3 sam_coppelia/tools/sam_bridge.py 8080 &        # app bridge
 - **Message it supports:** NavFn draws the path (Dijkstra, not A*). MPPI tries 2,000 candidate trajectories at 20 Hz and picks the velocity to apply now.
 - **Numbers to include:** batch_size 2000 · time_steps 56 · model_dt 0.05 · 20 Hz
 - **Where to get it:** RViz2 with /plan and the MPPI trajectories (`visualize: true` in nav2_sam.yaml)
+- **Reference images (start from these):**
+    - [`15-ref-pepper-nav2-rviz.png`](../images/03-navigation/references/15-ref-pepper-nav2-rviz.png) — Style reference for figures 13–15: Pepper with Nav2 in RViz2 (AMCL particles, costmap inflation, path, Nav2 panel). Same panels to capture for SAM.
 
 <a id="16"></a>
 
@@ -176,6 +188,9 @@ python3 sam_coppelia/tools/sam_bridge.py 8080 &        # app bridge
 - **Message it supports:** place_navigator turns the name into a pose from places.yaml and sends it to Nav2. SAM reached 9 of 10 places with a mean error of 0.20 m.
 - **Numbers to include:** 9/10 and 10/10 in two runs · mean error 0.201 m, 4.2° · the dining room is the one that fails
 - **Where to get it:** results/coppelia/nav/lugares_r2/summary.md; sam_coppelia/config/places.yaml
+- **Reference images (start from these):**
+    - [`16-ref-house-map-places-draft.png`](../images/03-navigation/references/16-ref-house-map-places-draft.png) — Draft generated from sam_coppelia/maps/house.pgm and config/places.yaml: the saved map with the 10 named places and SAM's heading at each. Can be used as is or polished.
+    - [`16-ref-museum-places-style.jpg`](../images/03-navigation/references/16-ref-museum-places-style.jpg) — Style reference only (Pepper museum version, not for publication): how the places map looked in the earlier phase.
 
 <a id="23"></a>
 
@@ -185,6 +200,9 @@ python3 sam_coppelia/tools/sam_bridge.py 8080 &        # app bridge
 - **What it must show:** Screenshot of SAM's arm with the 5 joints labelled and the TCP marked between the fingers.
 - **Message it supports:** Inverse kinematics finds the angles that bring the hand's working point (TCP, between the fingers) to the object. A 5-joint arm cannot reach every orientation.
 - **Where to get it:** sam_manipulacion/sam_manipulacion/agarre.py
+- **Reference images (start from these):**
+    - [`23-ref-arm-side-view.png`](../images/05-manipulation/references/23-ref-arm-side-view.png) — Side view of SAM's arm and hand reaching the banana: base image to label the joints and the TCP.
+    - [`23-ref-hand-holding-side.png`](../images/05-manipulation/references/23-ref-hand-holding-side.png) — Side view of the hand holding the banana: the TCP lies between the fingertips.
 
 <a id="24"></a>
 
@@ -204,6 +222,8 @@ python3 sam_coppelia/tools/sam_bridge.py 8080 &        # app bridge
 - **What it must show:** Log excerpt with “Status.SUCCESS” and the per-object results table, highlighting the failed entry.
 - **Message it supports:** The tree can end in SUCCESS with an object marked failed: accepting failures is part of the design. Results must be read per object.
 - **Where to get it:** results/sam/bt/mesa_cocina_v*/bt.log and acciones.jsonl
+- **Reference images (start from these):**
+    - [`31-ref-log-excerpt-draft.png`](../images/06-behavior-app-monitor/references/31-ref-log-excerpt-draft.png) — Draft generated from results/sam/bt/mesa_cocina_v6_detector_1ep/salida.log, episode 1: the banana grasp fails twice and the banana is still seen on the table, yet the tree ends in Status.SUCCESS. Can be used as is or polished.
 
 <a id="32"></a>
 
@@ -213,6 +233,9 @@ python3 sam_coppelia/tools/sam_bridge.py 8080 &        # app bridge
 - **What it must show:** App on the “Cámara & Control” tab with the YOLO view on a person in the house. On the emulator: `flutter run -d emulator-5554`.
 - **Message it supports:** From the phone you see SAM's camera (plain or with YOLO), drive the base with a D-pad and turn the head.
 - **Where to get it:** pepper_app/lib/main.dart; sam_coppelia/tools/sam_bridge.py
+- **Reference images (start from these):**
+    - [`32-ref-app-camera-pepper.jpg`](../images/06-behavior-app-monitor/references/32-ref-app-camera-pepper.jpg) — Layout reference only (Pepper version of the app, not for publication): the Camera & Control tab.
+    - [`32-ref-app-yolo-pepper.jpg`](../images/06-behavior-app-monitor/references/32-ref-app-yolo-pepper.jpg) — Layout reference only (Pepper version): the YOLO view.
 
 <a id="33"></a>
 
@@ -222,6 +245,8 @@ python3 sam_coppelia/tools/sam_bridge.py 8080 &        # app bridge
 - **What it must show:** 3–4 message conversation on the “Chat” tab: a place command and the arrival reply.
 - **Message it supports:** In the chat, Gemini receives the sentence and the camera image and picks a tool: “go to the kitchen” → go_to_place → Nav2. On arrival SAM replies “Llegué a…”.
 - **Where to get it:** pepper_app/bridge/gemini_agent.py
+- **Reference images (start from these):**
+    - [`33-ref-app-chat-pepper.jpg`](../images/06-behavior-app-monitor/references/33-ref-app-chat-pepper.jpg) — Layout reference only (Pepper version, museum places): the Chat tab. The SAM capture should show house places.
 
 <a id="34"></a>
 
@@ -241,6 +266,8 @@ python3 sam_coppelia/tools/sam_bridge.py 8080 &        # app bridge
 - **What it must show:** Groot2 screenshot at the end of a request (all nodes green except YaLoTengo).
 - **Message it supports:** At the end the tree is green; “¿Ya tengo la banana?” in FAILURE is correct (it did not have it yet) and “Rendirse” was not used.
 - **Where to get it:** Groot2 1.10 → Monitor → localhost:1670 → Connect → double-click “Pedido”
+- **Reference images (start from these):**
+    - [`36-ref-groot2-test-tree.png`](../images/06-behavior-app-monitor/references/36-ref-groot2-test-tree.png) — Toy tree used to test the Groot2 protocol. Reference for the Groot2 look; not the real fetch tree.
 
 <a id="37"></a>
 
@@ -279,6 +306,8 @@ python3 sam_coppelia/tools/sam_bridge.py 8080 &        # app bridge
 - **What it must show:** List of 5–6 items with a status icon.
 - **Message it supports:** It works in trials; it still needs more repetitions and the open items closed.
 - **Where to get it:** results/coppelia/fetch/*/summary.md; Kervin-Backend/README.md
+- **Reference images (start from these):**
+    - [`43-ref-bed-raised-on-cubes.png`](../images/07-integration-and-closing/references/43-ref-bed-raised-on-cubes.png) — Lesson learned: the bed was raised 11 cm on cubes, yet the bottle on the bed was withdrawn (the fingers tip it over).
 
 <a id="44"></a>
 
