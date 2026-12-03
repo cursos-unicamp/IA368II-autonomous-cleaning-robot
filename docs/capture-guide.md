@@ -30,31 +30,31 @@ python3 sam_coppelia/tools/sam_bridge.py 8080 &        # app bridge
 | # | File | Type | Done |
 |---|---|---|---|
 | 01 | `images/00-introduction/01-sam-in-the-house.png` | 📸 Captured (2026-12-03) | ☑ |
-| 02 | `images/00-introduction/02-who-does-what.png` | 🛠 Diagram pending | ☐ |
-| 04 | `images/01-from-pepper-to-sam/04-naming-v8-to-v9.png` | 🛠 Diagram pending | ☐ |
-| 06 | `images/01-from-pepper-to-sam/06-pepper-vs-sam.png` | 🛠 Diagram pending | ☐ |
-| 07 | `images/01-from-pepper-to-sam/07-sam-urdf-pipeline.png` | 🛠 Diagram pending | ☐ |
-| 08 | `images/01-from-pepper-to-sam/08-same-interface-as-pepper.png` | 🛠 Diagram pending | ☐ |
-| 09 | `images/02-simulation/09-velocity-command.png` | 🛠 Diagram pending | ☐ |
-| 10 | `images/02-simulation/10-odometry-vs-ground-truth.png` | 🛠 Diagram pending | ☐ |
-| 11 | `images/02-simulation/11-tf-frames.png` | 📸 Capture pending | ☐ |
+| 02 | `images/00-introduction/02-who-does-what.png` | 🛠 Diagram (2026-12-03) | ☑ |
+| 04 | `images/01-from-pepper-to-sam/04-naming-v8-to-v9.png` | 🛠 Diagram (2026-12-03) | ☑ |
+| 06 | `images/01-from-pepper-to-sam/06-pepper-vs-sam.png` | 🛠 Diagram (2026-12-03) | ☑ |
+| 07 | `images/01-from-pepper-to-sam/07-sam-urdf-pipeline.png` | 🛠 Diagram (2026-12-03) | ☑ |
+| 08 | `images/01-from-pepper-to-sam/08-same-interface-as-pepper.png` | 🛠 Diagram (2026-12-03) | ☑ |
+| 09 | `images/02-simulation/09-velocity-command.png` | 🛠 Diagram (2026-12-03) | ☑ |
+| 10 | `images/02-simulation/10-odometry-vs-ground-truth.png` | 🛠 Diagram (2026-12-03) | ☑ |
+| 11 | `images/02-simulation/11-tf-frames.png` | 📸 Captured (2026-12-03) | ☑ |
 | 12 | `images/03-navigation/12-slam-map-vs-house.png` | 📸 Capture pending | ☐ |
-| 13 | `images/03-navigation/13-amcl-particles.png` | 📸 Capture pending | ☐ |
-| 14 | `images/03-navigation/14-costmaps.png` | 📸 Capture pending | ☐ |
-| 15 | `images/03-navigation/15-navfn-and-mppi.png` | 📸 Capture pending | ☐ |
-| 16 | `images/03-navigation/16-go-to-the-kitchen.png` | 📸 Capture pending | ☐ |
+| 13 | `images/03-navigation/13-amcl-particles.png` | 📸 Captured (2026-12-03) | ☑ |
+| 14 | `images/03-navigation/14-costmaps.png` | 📸 Captured (2026-12-03) | ☑ |
+| 15 | `images/03-navigation/15-navfn-and-mppi.png` | 📸 Captured (2026-12-03) | ☑ |
+| 16 | `images/03-navigation/16-go-to-the-kitchen.png` | 📸 Captured (2026-12-03) | ☑ |
 | 23 | `images/05-manipulation/23-kinematics-and-tcp.png` | 📸 Captured and labelled (2026-12-03) | ☑ |
 | 24 | `images/05-manipulation/24-demonstrations-to-gmm.png` | 📸 Capture pending | ☐ |
-| 31 | `images/06-behavior-app-monitor/31-success-is-not-everything.png` | 🛠 Diagram pending | ☐ |
+| 31 | `images/06-behavior-app-monitor/31-success-is-not-everything.png` | 🛠 Diagram (2026-12-03) | ☑ |
 | 32 | `images/06-behavior-app-monitor/32-app-camera-and-control.png` | 📸 Capture pending | ☐ |
 | 33 | `images/06-behavior-app-monitor/33-app-chat-gemini.png` | 📸 Capture pending | ☐ |
 | 34 | `images/06-behavior-app-monitor/34-app-visitor.png` | 📸 Capture pending | ☐ |
 | 36 | `images/06-behavior-app-monitor/36-groot2-final-success.png` | 📸 Capture pending | ☐ |
-| 37 | `images/06-behavior-app-monitor/37-kervin-library-and-request.png` | 📸 Capture pending | ☐ |
-| 38 | `images/06-behavior-app-monitor/38-kervin-summary.png` | 📸 Capture pending | ☐ |
-| 39 | `images/07-integration-and-closing/39-bring-me-the-banana-chain.png` | 🛠 Diagram pending | ☐ |
-| 43 | `images/07-integration-and-closing/43-still-open.png` | 🛠 Diagram pending | ☐ |
-| 44 | `images/07-integration-and-closing/44-three-levels-of-evidence.png` | 🛠 Diagram pending | ☐ |
+| 37 | `images/06-behavior-app-monitor/37-kervin-library-and-request.png` | 📸 Captured, in-browser demo (2026-12-03) | ☑ |
+| 38 | `images/06-behavior-app-monitor/38-kervin-summary.png` | 📸 Captured, in-browser demo (2026-12-03) | ☑ |
+| 39 | `images/07-integration-and-closing/39-bring-me-the-banana-chain.png` | 🛠 Diagram (2026-12-03) | ☑ |
+| 43 | `images/07-integration-and-closing/43-still-open.png` | 🛠 Diagram (2026-12-03) | ☑ |
+| 44 | `images/07-integration-and-closing/44-three-levels-of-evidence.png` | 🛠 Diagram (2026-12-03) | ☑ |
 
 <a id="01"></a>
 
@@ -70,7 +70,7 @@ python3 sam_coppelia/tools/sam_bridge.py 8080 &        # app bridge
 
 <a id="02"></a>
 
-### 02 · Who does what — 🛠 Diagram pending
+### 02 · Who does what — ✅ Done
 
 - **File:** `images/00-introduction/02-who-does-what.png`
 - **What it must show:** Start from a screenshot of https://sam-ia368.vercel.app and simplify it to about 6 boxes.
@@ -79,7 +79,7 @@ python3 sam_coppelia/tools/sam_bridge.py 8080 &        # app bridge
 
 <a id="04"></a>
 
-### 04 · Porting principle: keep the names — 🛠 Diagram pending
+### 04 · Porting principle: keep the names — ✅ Done
 
 - **File:** `images/01-from-pepper-to-sam/04-naming-v8-to-v9.png`
 - **What it must show:** 6–8 row table: V8 name | ROS 1 type | ROS 2 equivalent.
@@ -90,7 +90,7 @@ python3 sam_coppelia/tools/sam_bridge.py 8080 &        # app bridge
 
 <a id="06"></a>
 
-### 06 · What SAM is, compared with Pepper — 🛠 Diagram pending
+### 06 · What SAM is, compared with Pepper — ✅ Done
 
 - **File:** `images/01-from-pepper-to-sam/06-pepper-vs-sam.png`
 - **What it must show:** Two images with arrows labelled “kept” / “changed”. For SAM, a front view in CoppeliaSim on a neutral background.
@@ -101,7 +101,7 @@ python3 sam_coppelia/tools/sam_bridge.py 8080 &        # app bridge
 
 <a id="07"></a>
 
-### 07 · How we interpreted the model: the scene is the source of truth — 🛠 Diagram pending
+### 07 · How we interpreted the model: the scene is the source of truth — ✅ Done
 
 - **File:** `images/01-from-pepper-to-sam/07-sam-urdf-pipeline.png`
 - **What it must show:** Four-box flow with the script names and a note: “Pepper URDF unchanged”.
@@ -110,7 +110,7 @@ python3 sam_coppelia/tools/sam_bridge.py 8080 &        # app bridge
 
 <a id="08"></a>
 
-### 08 · Same interface, different robot — 🛠 Diagram pending
+### 08 · Same interface, different robot — ✅ Done
 
 - **File:** `images/01-from-pepper-to-sam/08-same-interface-as-pepper.png`
 - **What it must show:** Two columns: “Pepper name” → “what exists on SAM”. Highlight in green what was reused without changes.
@@ -119,7 +119,7 @@ python3 sam_coppelia/tools/sam_bridge.py 8080 &        # app bridge
 
 <a id="09"></a>
 
-### 09 · A velocity command reaches the wheels — 🛠 Diagram pending
+### 09 · A velocity command reaches the wheels — ✅ Done
 
 - **File:** `images/02-simulation/09-velocity-command.png`
 - **What it must show:** Vertical flow: program → /sam/cmd_vel → sam_ros2.lua → motors → physics; and back: odom, groundtruth, scan, /clock.
@@ -129,7 +129,7 @@ python3 sam_coppelia/tools/sam_bridge.py 8080 &        # app bridge
 
 <a id="10"></a>
 
-### 10 · Odometry is not the true position — 🛠 Diagram pending
+### 10 · Odometry is not the true position — ✅ Done
 
 - **File:** `images/02-simulation/10-odometry-vs-ground-truth.png`
 - **What it must show:** Two overlaid arrows or bars (true vs odometry) for the turn.
@@ -139,7 +139,7 @@ python3 sam_coppelia/tools/sam_bridge.py 8080 &        # app bridge
 
 <a id="11"></a>
 
-### 11 · Relative to what: frames and TF — 📸 Capture pending
+### 11 · Relative to what: frames and TF — ✅ Done
 
 - **File:** `images/02-simulation/11-tf-frames.png`
 - **What it must show:** RViz2 with TF enabled and frame names visible, large axes. Optional: `ros2 run tf2_tools view_frames` and crop the tree.
@@ -160,7 +160,7 @@ python3 sam_coppelia/tools/sam_bridge.py 8080 &        # app bridge
 
 <a id="13"></a>
 
-### 13 · Localising in the map: AMCL — 📸 Capture pending
+### 13 · Localising in the map: AMCL — ✅ Done
 
 - **File:** `images/03-navigation/13-amcl-particles.png`
 - **What it must show:** RViz2 with ParticleCloud visible. Ideally two shots: particles spread at start and concentrated after moving.
@@ -170,7 +170,7 @@ python3 sam_coppelia/tools/sam_bridge.py 8080 &        # app bridge
 
 <a id="14"></a>
 
-### 14 · Where to pass: costmaps — 📸 Capture pending
+### 14 · Where to pass: costmaps — ✅ Done
 
 - **File:** `images/03-navigation/14-costmaps.png`
 - **What it must show:** RViz2 with both costmaps and the robot footprint; better if a person shows up in the local costmap.
@@ -180,7 +180,7 @@ python3 sam_coppelia/tools/sam_bridge.py 8080 &        # app bridge
 
 <a id="15"></a>
 
-### 15 · Planning and control: NavFn + MPPI — 📸 Capture pending
+### 15 · Planning and control: NavFn + MPPI — ✅ Done
 
 - **File:** `images/03-navigation/15-navfn-and-mppi.png`
 - **What it must show:** Screenshot during a “go to the kitchen”: green path plus the fan of MPPI trajectories in front of the robot.
@@ -192,7 +192,7 @@ python3 sam_coppelia/tools/sam_bridge.py 8080 &        # app bridge
 
 <a id="16"></a>
 
-### 16 · “Go to the kitchen” — 📸 Capture pending
+### 16 · “Go to the kitchen” — ✅ Done
 
 - **File:** `images/03-navigation/16-go-to-the-kitchen.png`
 - **What it must show:** RViz2 with the map and the 10 places marked (or the map with labels drawn on top) plus the results table.
@@ -227,7 +227,7 @@ python3 sam_coppelia/tools/sam_bridge.py 8080 &        # app bridge
 
 <a id="31"></a>
 
-### 31 · SUCCESS does not mean everything ended up in the bin — 🛠 Diagram pending
+### 31 · SUCCESS does not mean everything ended up in the bin — ✅ Done
 
 - **File:** `images/06-behavior-app-monitor/31-success-is-not-everything.png`
 - **What it must show:** Log excerpt with “Status.SUCCESS” and the per-object results table, highlighting the failed entry.
@@ -282,7 +282,7 @@ python3 sam_coppelia/tools/sam_bridge.py 8080 &        # app bridge
 
 <a id="37"></a>
 
-### 37 · Kervin panel: tree library and current request — 📸 Capture pending
+### 37 · Kervin panel: tree library and current request — ✅ Done
 
 - **File:** `images/06-behavior-app-monitor/37-kervin-library-and-request.png`
 - **What it must show:** Panel with `?autoplay` halfway through: library with approved branches and the current request running. State on the slide if it is the in-browser demo.
@@ -292,7 +292,7 @@ python3 sam_coppelia/tools/sam_bridge.py 8080 &        # app bridge
 
 <a id="38"></a>
 
-### 38 · Kervin panel: orchestrator vs planner — 📸 Capture pending
+### 38 · Kervin panel: orchestrator vs planner — ✅ Done
 
 - **File:** `images/06-behavior-app-monitor/38-kervin-summary.png`
 - **What it must show:** The orchestrator (Gemini) decides which task to request; the planner builds the tree only if the task is new; the monitor decides whether it is kept.
@@ -301,7 +301,7 @@ python3 sam_coppelia/tools/sam_bridge.py 8080 &        # app bridge
 
 <a id="39"></a>
 
-### 39 · The full chain: “bring me the banana” — 🛠 Diagram pending
+### 39 · The full chain: “bring me the banana” — ✅ Done
 
 - **File:** `images/07-integration-and-closing/39-bring-me-the-banana-chain.png`
 - **What it must show:** Horizontal flow of modules and, under each arrow, the condition checked before handing over to the next one.
@@ -311,7 +311,7 @@ python3 sam_coppelia/tools/sam_bridge.py 8080 &        # app bridge
 
 <a id="43"></a>
 
-### 43 · What is still open — 🛠 Diagram pending
+### 43 · What is still open — ✅ Done
 
 - **File:** `images/07-integration-and-closing/43-still-open.png`
 - **What it must show:** List of 5–6 items with a status icon.
@@ -322,7 +322,7 @@ python3 sam_coppelia/tools/sam_bridge.py 8080 &        # app bridge
 
 <a id="44"></a>
 
-### 44 · Three levels of evidence — 🛠 Diagram pending
+### 44 · Three levels of evidence — ✅ Done
 
 - **File:** `images/07-integration-and-closing/44-three-levels-of-evidence.png`
 - **What it must show:** Three steps or arrows, with one project example under each.

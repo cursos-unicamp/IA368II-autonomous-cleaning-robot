@@ -12,7 +12,7 @@ Each figure below has:
 
 Some figures also list **reference images** (in `images/<act>/references/`): drafts generated from the recorded data, alternative photos, and style references from the earlier Pepper phase. References marked “not for publication” are only there to show the expected layout.
 
-**Progress:** 19 ready · 13 screenshots pending · 12 diagrams pending · 44 figures in total.
+**Progress:** 38 ready · 6 screenshots pending (12, 24, 32, 33, 34, 36) · 44 figures in total.
 
 > **Results are from simulation (CoppeliaSim)** and from a small number of runs unless stated otherwise. Several checks (object lifted, object in the bin, AMCL re-localisation) use the simulator's ground truth.
 
@@ -61,7 +61,7 @@ Some figures also list **reference images** (in `images/<act>/references/`): dra
 
 **Source.** docs/arquitectura_sam.html (published at https://sam-ia368.vercel.app)
 
-**Status.** 🛠 Diagram pending — see the [capture guide](capture-guide.md#02).
+**Status.** ✅ Ready — diagram built from the sources listed above (2026-12-03).
 
 ---
 
@@ -93,7 +93,7 @@ Some figures also list **reference images** (in `images/<act>/references/`): dra
 
 **Source.** Pepper-in-ROS2-Jazzy-and-Ubuntu-24 · README.md, section “Nomenclatura: V8 (ROS 1) → V9 (ROS 2)”
 
-**Status.** 🛠 Diagram pending — see the [capture guide](capture-guide.md#04).
+**Status.** ✅ Ready — diagram built from the sources listed above (2026-12-03).
 
 **Reference images.**
 
@@ -125,7 +125,7 @@ Some figures also list **reference images** (in `images/<act>/references/`): dra
 
 **Source.** Pepper: docs/img/fase1_rviz2.png · SAM: CoppeliaSim screenshot
 
-**Status.** 🛠 Diagram pending — see the [capture guide](capture-guide.md#06).
+**Status.** ✅ Ready — diagram built from the sources listed above (2026-12-03).
 
 **Reference images.**
 
@@ -143,7 +143,7 @@ Some figures also list **reference images** (in `images/<act>/references/`): dra
 
 **Source.** sam_manipulacion/README.md (“Bitácora técnica → Qué hay”); tools/export_scene.py, make_urdf.py, check_fk.py, make_srdf.py
 
-**Status.** 🛠 Diagram pending — see the [capture guide](capture-guide.md#07).
+**Status.** ✅ Ready — diagram built from the sources listed above (2026-12-03).
 
 ---
 
@@ -157,7 +157,7 @@ Some figures also list **reference images** (in `images/<act>/references/`): dra
 
 **Source.** sam_manipulacion/README.md (“Puente”); sam_coppelia/tools/sam_bridge.py
 
-**Status.** 🛠 Diagram pending — see the [capture guide](capture-guide.md#08).
+**Status.** ✅ Ready — diagram built from the sources listed above (2026-12-03).
 
 ---
 
@@ -175,7 +175,7 @@ Some figures also list **reference images** (in `images/<act>/references/`): dra
 
 **Source.** sam_coppelia/coppelia/sam_ros2.lua; sam_coppelia/sam_coppelia/clock_relay.py
 
-**Status.** 🛠 Diagram pending — see the [capture guide](capture-guide.md#09).
+**Status.** ✅ Ready — diagram built from the sources listed above (2026-12-03).
 
 ---
 
@@ -191,7 +191,7 @@ Some figures also list **reference images** (in `images/<act>/references/`): dra
 
 **Source.** sam_coppelia/README.md, “Probado (2026-11-24)”
 
-**Status.** 🛠 Diagram pending — see the [capture guide](capture-guide.md#10).
+**Status.** ✅ Ready — diagram built from the sources listed above (2026-12-03).
 
 ---
 
@@ -205,7 +205,7 @@ Some figures also list **reference images** (in `images/<act>/references/`): dra
 
 **Source.** RViz2 with the TF display
 
-**Status.** 📸 Capture pending — see the [capture guide](capture-guide.md#11).
+**Status.** ✅ Ready — live capture: CoppeliaSim + `nav.launch.py` + RViz2, branch `coppelia` (2026-12-03).
 
 **Reference images.**
 
@@ -243,7 +243,7 @@ Some figures also list **reference images** (in `images/<act>/references/`): dra
 
 **Source.** RViz2 (`ros2 launch sam_coppelia nav.launch.py`)
 
-**Status.** 📸 Capture pending — see the [capture guide](capture-guide.md#13).
+**Status.** ✅ Ready — live capture: CoppeliaSim + `nav.launch.py` + RViz2, branch `coppelia` (2026-12-03).
 
 ---
 
@@ -259,7 +259,7 @@ Some figures also list **reference images** (in `images/<act>/references/`): dra
 
 **Source.** RViz2: /global_costmap/costmap and /local_costmap/costmap
 
-**Status.** 📸 Capture pending — see the [capture guide](capture-guide.md#14).
+**Status.** ✅ Ready — live capture: CoppeliaSim + `nav.launch.py` + RViz2, branch `coppelia` (2026-12-03).
 
 ---
 
@@ -275,7 +275,7 @@ Some figures also list **reference images** (in `images/<act>/references/`): dra
 
 **Source.** RViz2 with /plan and the MPPI trajectories (`visualize: true` in nav2_sam.yaml)
 
-**Status.** 📸 Capture pending — see the [capture guide](capture-guide.md#15).
+**Status.** ✅ Ready — live capture: CoppeliaSim + `nav.launch.py` + RViz2, branch `coppelia` (2026-12-03).
 
 **Reference images.**
 
@@ -295,7 +295,7 @@ Some figures also list **reference images** (in `images/<act>/references/`): dra
 
 **Source.** results/coppelia/nav/lugares_r2/summary.md; sam_coppelia/config/places.yaml
 
-**Status.** 📸 Capture pending — see the [capture guide](capture-guide.md#16).
+**Status.** ✅ Ready — live capture: CoppeliaSim + `nav.launch.py` + RViz2, branch `coppelia` (2026-12-03).
 
 **Reference images.**
 
@@ -553,7 +553,7 @@ Some figures also list **reference images** (in `images/<act>/references/`): dra
 
 **Source.** results/sam/bt/mesa_cocina_v*/bt.log and acciones.jsonl
 
-**Status.** 🛠 Diagram pending — see the [capture guide](capture-guide.md#31).
+**Status.** ✅ Ready — diagram built from the sources listed above (2026-12-03).
 
 **Reference images.**
 
@@ -660,7 +660,7 @@ Some figures also list **reference images** (in `images/<act>/references/`): dra
 
 **Source.** Kervin-Frontend (http://localhost:5173 or https://sam-ia368.vercel.app/panel/)
 
-**Status.** 📸 Capture pending — see the [capture guide](capture-guide.md#37).
+**Status.** ✅ Ready — capture of the **in-browser demo** of the Kervin panel (no backend, no robot): say so on the slide (2026-12-03).
 
 ---
 
@@ -674,7 +674,7 @@ Some figures also list **reference images** (in `images/<act>/references/`): dra
 
 **Source.** Kervin-Frontend, Summary tab (`#resumen`)
 
-**Status.** 📸 Capture pending — see the [capture guide](capture-guide.md#38).
+**Status.** ✅ Ready — capture of the **in-browser demo** of the Kervin panel (no backend, no robot): say so on the slide (2026-12-03).
 
 ---
 
@@ -692,7 +692,7 @@ Some figures also list **reference images** (in `images/<act>/references/`): dra
 
 **Source.** sam_coppelia/house_fetch.py, fine_approach.py, fetch_tree.py; results/coppelia/fetch/summary.md
 
-**Status.** 🛠 Diagram pending — see the [capture guide](capture-guide.md#39).
+**Status.** ✅ Ready — diagram built from the sources listed above (2026-12-03).
 
 ---
 
@@ -760,7 +760,7 @@ Some figures also list **reference images** (in `images/<act>/references/`): dra
 
 **Source.** results/coppelia/fetch/*/summary.md; Kervin-Backend/README.md
 
-**Status.** 🛠 Diagram pending — see the [capture guide](capture-guide.md#43).
+**Status.** ✅ Ready — diagram built from the sources listed above (2026-12-03).
 
 **Reference images.**
 
@@ -778,7 +778,7 @@ Some figures also list **reference images** (in `images/<act>/references/`): dra
 
 **Source.** IA368II project study, “Conclusión del estudio”
 
-**Status.** 🛠 Diagram pending — see the [capture guide](capture-guide.md#44).
+**Status.** ✅ Ready — diagram built from the sources listed above (2026-12-03).
 
 ---
 
