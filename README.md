@@ -6,7 +6,7 @@ This repository explains the project through concise, English-language notes, di
 
 ## Project at a glance
 
-> **Status:** Image roteiro drafted. 19 figures are in place and 22 reference images support the rest; the remaining screenshots and diagrams are listed in the [capture guide](docs/capture-guide.md).
+> **Status:** Image roteiro drafted. 20 figures are in place and 22 reference images support the rest; the remaining screenshots and diagrams are listed in the [capture guide](docs/capture-guide.md).
 
 - **Course:** IA368II — Intelligent Autonomous Robots
 - **Team:** Ervin Bolívar and Kevin Inofuente

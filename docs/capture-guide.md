@@ -29,7 +29,7 @@ python3 sam_coppelia/tools/sam_bridge.py 8080 &        # app bridge
 
 | # | File | Type | Done |
 |---|---|---|---|
-| 01 | `images/00-introduction/01-sam-in-the-house.png` | 📸 Capture pending | ☐ |
+| 01 | `images/00-introduction/01-sam-in-the-house.png` | 📸 Captured (2026-12-03) | ☑ |
 | 02 | `images/00-introduction/02-who-does-what.png` | 🛠 Diagram pending | ☐ |
 | 04 | `images/01-from-pepper-to-sam/04-naming-v8-to-v9.png` | 🛠 Diagram pending | ☐ |
 | 06 | `images/01-from-pepper-to-sam/06-pepper-vs-sam.png` | 🛠 Diagram pending | ☐ |
