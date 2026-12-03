@@ -44,7 +44,7 @@ python3 sam_coppelia/tools/sam_bridge.py 8080 &        # app bridge
 | 15 | `images/03-navigation/15-navfn-and-mppi.png` | 📸 Captured (2026-12-03) | ☑ |
 | 16 | `images/03-navigation/16-go-to-the-kitchen.png` | 📸 Captured (2026-12-03) | ☑ |
 | 23 | `images/05-manipulation/23-kinematics-and-tcp.png` | 📸 Captured and labelled (2026-12-03) | ☑ |
-| 24 | `images/05-manipulation/24-demonstrations-to-gmm.png` | 📸 Capture pending | ☐ |
+| 24 | `images/05-manipulation/24-demonstrations-to-gmm.gif` | 🟡 GIF of the GMM grasp (2026-12-03); teleoperation capture pending | ☐ |
 | 31 | `images/06-behavior-app-monitor/31-success-is-not-everything.png` | 🛠 Diagram (2026-12-03) | ☑ |
 | 32 | `images/06-behavior-app-monitor/32-app-camera-and-control.png` | 📸 Capture pending | ☐ |
 | 33 | `images/06-behavior-app-monitor/33-app-chat-gemini.png` | 📸 Capture pending | ☐ |

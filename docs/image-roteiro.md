@@ -429,7 +429,7 @@ Some figures also list **reference images** (in `images/<act>/references/`): dra
 
 ### 24 · Teaching how to grasp: demonstrations → GMM
 
-![Teaching how to grasp: demonstrations → GMM](../images/05-manipulation/24-demonstrations-to-gmm.png)
+![Teaching how to grasp: demonstrations → GMM](../images/05-manipulation/24-demonstrations-to-gmm.gif)
 
 **Key message.** A person drives the hand from the keyboard and records grasps that hold the object; a Gaussian mixture learns where and how to take it.
 
@@ -437,9 +437,9 @@ Some figures also list **reference images** (in `images/<act>/references/`): dra
 
 **Data.** Bottle: 11 demonstrations · sofa banana: 10 demonstrations
 
-**Source.** sam_manipulacion/tools/teleop_demo.py, demo_gmm.py; docs/agarre_aprendido_por_demostracion.md
+**Source.** sam_manipulacion/tools/teleop_demo.py, demo_gmm.py; docs/agarre_aprendido_por_demostracion.md · GIF recorded on 2026-12-03 in the bench scene (`banco_mesa_cocina.ttt`, `coppelia` 56f81f7): `teleop_demo.py --objeto botella_delgada --auto config/grasp_demo_gmm_botella.json --ensayos 2`, frames from a fixed vision sensor every 0.4 s. Trial 1 of 2 shown; both held (+53 mm and +61 mm). It shows the GMM side (sample → IK → grasp → lift); a capture of a person teleoperating is still missing.
 
-**Status.** 📸 Capture pending — see the [capture guide](capture-guide.md#24).
+**Status.** 🟡 GIF ready (GMM execution); teleoperation capture pending
 
 ---
 
